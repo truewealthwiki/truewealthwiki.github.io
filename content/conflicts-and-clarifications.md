@@ -1,0 +1,43 @@
+---
+title: "Conflicts and Clarifications"
+description: "Places where Gordo's positions differ across posts, or need a clarification, listed with dates for him to rule on."
+tags:
+  - overview
+updated: 2026-12-30
+---
+This page lists places where Gordo's writing differs over time, or where readers could reasonably be confused. None of these has been ruled on yet. Each item gives the dates and links to the source pages.
+
+Status key: **clarification** (wording differs, and a ruling would settle how the wiki describes it), **context** (differs by stage of life or situation, not necessarily a conflict), **evolution** (his approach changed).
+
+## Open items
+
+1. **Wealth In Time divisor (clarification).** December 20, 2022: net worth divided by spending ([[src-whats-the-cost-in-time]]). February 21, 2023: net worth divided by current annual spending ([[src-core-capital-part-one]]). August 14, 2025: net worth divided by Core Cost of Living ([[src-the-wealth-ladder]]). Question: should the wiki use "spending" or "Core Cost of Living" as the standard divisor, or say either can be used?
+
+2. **Top Ten List shortened to three items (clarification).** October 1, 2024: "My Top Ten list has shortened to three items" ([[src-personal-review-template]]). December 10, 2026, and the 1,000-Day Planner: the Top Ten List stays a list of ten, and no more than three priorities are chosen from it for daily action ([[src-setting-priorities]], [[book-1000-day-planner]]). Question: does the 2024 line mean the list itself shrank, or that he was working on three priorities from it?
+
+3. **Saying no and a season of yes (context).** Successful people constantly say no, and Gordo describes an identity where his default answer was no. September 10, 2026: a season of yes steps outside that no-life, and yes and no walk hand in hand ([[src-seasonal-excellence]]). The family mantra "It's OK to Say No" is about reducing stress and keeping children safe (January 3, 2023, [[src-all-family-is-optional]]). Question: should the wiki present these as fitting different situations?
+
+4. **Social media (evolution).** September 11, 2025: before a trip he deleted X and Instagram from his phone ([[src-dream-it-then-do-it]]). June 4, 2026: the Social Media Lite game allows social media after exercise, real-world work, and writing, because he didn't want to ghost his pals ([[src-social-media-lite]]). Question: is Social Media Lite his current approach?
+
+5. **Marriage filter (context).** December 17, 2024: in the early years the filter was fun; with babies and preschoolers it shifted to "will this benefit the marriage?"; later, fun returns ([[src-life-themes]]). Listed so the wiki doesn't present one filter as permanent.
+
+6. **Extreme exercise and health (clarification).** August 27, 2026: large cohort studies show a benefit from daily movement but nothing from extreme daily training, and he hasn't found justifications for his own extreme exercise habit ([[src-redefining-aging]]). Elsewhere he writes about ambitious performance goals, such as world-best age-group times (February 4, 2025, [[src-the-next-1000-days]]). Question: how should the wiki describe the balance between daily movement for health and training for performance?
+
+7. **College capital (clarification).** August 28, 2025: he will buy unspent college capital from his kids, and purchase whatever they don't spend for the next generation ([[src-protecting-your-wealth]]). October 8, 2026: he agreed to "buy" what is left of a 529, meaning he will roll it forward for future descendants and allocate an equivalent amount of family capital ([[src-the-financial-transition-to-adulthood]]). The two fit together, but the 2026 post explains what "buy" means. Question: should the wiki use the 2026 explanation everywhere?
+
+8. **Yelling count (clarification, private detail).** June 4, 2024 and December 4, 2025 give different counts of times he yelled at his kids ([[src-family-trips]], [[src-teen-tactics-part-two]]). Both are family details. The wiki leaves the counts out and keeps only the lesson, don't act on anger. Question: OK to leave the counts out?
+
+9. **Christchurch cost of living (clarification, figures omitted).** December 20, 2022 gives one cost of living for Christchurch and a WIT of 40 years ([[src-whats-the-cost-in-time]]). October 15, 2024 gives a different Core Cost of Living for the same period ([[src-cash-flow-and-cash-coverage]]). The figures are household numbers, so they are not shown on the wiki. Question: is there a preferred way to describe this period without figures?
+
+10. **Optimization (context).** May 7, 2026: "Optimization is an illusion," and being mostly right for a long period matters more ([[src-be-the-spark]]). Other posts set ambitious goals and track progress. Question: should the wiki say optimization is an illusion for life choices, while goals still guide daily action?
+
+## House style notes
+
+- Some posts write "Wealth in Time." This wiki uses "Wealth In Time," then WIT after the first use on a page.
+- Gordo is referred to in the third person.
+
+## Related
+
+- [[wealth-in-time]]
+- [[the-top-ten-list]]
+- [[thinking-better]]
