@@ -6,17 +6,14 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-11-05.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published November 5, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/whats-the-point)
 
-## Key points
+## Summary
 
-- If it's not about money then don't fool yourself. Make yourself the project. Be A Better Man strategy.
-- Make the team better, but not exclusively service to others.
-- Solving interesting problems: human performance for 30 years. Learn from the best, document.
-- Golden age of learning via podcasts.
-- The point is whatever we want it to be; free to change direction. Meet obligations to minor children, strengthen marriage, resist hurting himself for short-term gain.
-- Weed the clueless from your feed. Basic fitness is the best anti-aging protocol. Get so good the world can't ignore you.
+If something isn't about money, Gordo says, don't fool yourself about it. Make yourself the project. His own strategy was to become a better man and to make the team better, without serving others exclusively. He has spent 30 years solving interesting problems in human performance, learning from the best and documenting what he learns. He considers the current era a golden age for learning through podcasts.
+
+The point of life is whatever we want it to be, and we are free to change direction. His constraints are to meet his obligations to his minor children, strengthen his marriage, and resist hurting himself for short-term gain. He also advises removing uninformed voices from your information feed. Basic fitness, in his view, is the best way to age well, and he encourages readers to become very good at their work.
 
 Part of the [[sources|source index]].

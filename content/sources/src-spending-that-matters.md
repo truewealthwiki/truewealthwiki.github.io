@@ -6,18 +6,20 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-01-16.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published January 16, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/spending-that-matters)
 
-## Key points
+## Summary
 
-- 15-40 saved half of earnings; Core Capital enables living for "free." Started small: house in Christchurch, rent spare rooms. Skills to build financial capital differ from preserving it; financial skills little to do with managing human capital.
-- Early in second marriage realized truly scarce: friends, companionship, shared experiences. Told to spend on experiences but conditioning attracts to luxury experience. Best friendships strengthened by shared adversity; fatherhood most difficult thing, shared with wife, drew closer.
-- Benefits of long-term relationship need long time in it. Luxury spending distraction from elephant: life structure that is unsustainable. Escape trips from house of little people; leaving kids behind probably not answer. Looks great on Instagram, not the answer.
-- Escapism links to total stress load. Acceptable escapes: illness, paid time off, sabbaticals, family leave; hidden: self-medication with drugs, fatigue, alcohol. "Escapism is a desire to ignore, evade or avoid the reality of our lives." Modify day-to-day reality.
-- Spending that changes reality: childcare that lets him spend time with spouse, exercise consistently, keeps well back from edge. 2012 cash crunch, more than 100% invested in local property; trimmed discretionary but kept childcare. Trained someone to put kids to bed; two nights a week. Peak three kids under four. Childcare changed reality, benefited marriage.
-- Change daily reality: exercise, better nutrition, sleep, less avoidance via self-medication, remove situations that bring out worst. "All I want to know is where I am going to die, so I'll never go there." Meltdown storm: driving, bickering, traffic, fatigue, hunger, haven't exercised. Discretionary budget targets avoiding that: childcare, driving assistance, healthy food, removing bickering, preserving unscheduled time. Never criticize someone helping achieve goals.
-- World unlimited appetite for spending and time; culture nudges to luxury and ease. Real problems great; needs time and headspace. Spend differently than demographic; changes reality of home life, benefits marriage. "Use spending to create space in daily living. Use the space to work on interesting problems."
+From age 15 to 40, Gordo saved half of his earnings. His Core Capital allowed him to live with very low housing costs, starting with a house in Christchurch where he rented out spare rooms. The skills that build financial capital differ from those that preserve it, and financial skills have little to do with managing human capital.
+
+Early in his second marriage, he realized what was truly scarce: friends, companionship, and shared experiences. People are often told to spend on experiences, but conditioning draws them toward luxury. The best friendships are often strengthened by shared adversity, and fatherhood, the most difficult thing he has done, drew him and his wife closer. The benefits of a long-term relationship only come from spending a long time in it.
+
+Luxury spending can distract from an unsustainable life structure. Escaping with trips away from young children probably isn't the answer, even if the trips look good online. "Escapism is a desire to ignore, evade or avoid the reality of our lives." Acceptable escapes include illness, paid time off, sabbaticals, and family leave; hidden ones include alcohol, drugs, and fatigue. Gordo prefers to change day-to-day reality.
+
+Childcare changed his reality by letting him spend time with his wife, exercise consistently, and stay well back from his limit. During a cash crunch in 2012, when the family had invested heavily in local property, they trimmed discretionary spending but kept childcare. They trained someone to put the children to bed two nights a week, at a time when they had three young children.
+
+Other changes to daily reality include exercise, better nutrition, sleep, less avoidance, and removing situations that bring out the worst. Meltdowns tend to combine driving, bickering, traffic, fatigue, hunger, and a lack of exercise. His discretionary budget goes toward childcare, help with driving, healthy food, reducing bickering, and preserving unscheduled time. He advises never criticizing someone who is helping you achieve your goals. The world offers unlimited ways to spend money and time, and culture nudges people toward luxury and ease. His advice is "Use spending to create space in daily living. Use the space to work on interesting problems."
 
 Part of the [[sources|source index]].

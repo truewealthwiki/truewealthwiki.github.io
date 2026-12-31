@@ -6,15 +6,14 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-05-27.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published May 27, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/watching-tv-with-the-sound-off)
 
-## Key points
+## Summary
 
-- Look at actions and revealed preferences. Don't listen to what is said; notice what is done.
-- Use real name, real photos, open life. Choose mentors who've done what you seek. Steer clear of lifestyles you don't want to emulate.
-- Training logs, weekly review notes, monthly cash review, quarterly strategic review, annual family review.
-- Note daily positive actions.
+Gordo judges by actions and revealed preferences rather than by what people say. He lives openly, using his real name and real photos. He chooses mentors who have done what he wants to do and stays away from lifestyles he doesn't want to copy.
+
+He keeps training logs, weekly review notes, a monthly cash review, a quarterly strategic review, and an annual family review, and he notes positive actions each day.
 
 Part of the [[sources|source index]].

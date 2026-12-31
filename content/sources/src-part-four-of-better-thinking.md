@@ -6,15 +6,12 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-04-15.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published April 15, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/part-four-of-better-thinking)
 
-## Key points
+## Summary
 
-- Require more than one person for decisions: spouse, confidant, fiduciary, investment committee. Small high-trust groups.
-- Filters: notice when someone inconveniences themselves to do the right thing; notice when someone lies.
-- Fewer decisions, slower decisions, fewer errors. Good enough is good enough in investing.
-- Let others be wrong.
+When a decision has material downside, Gordo involves more than one person, such as a spouse, a confidant, a fiduciary, or an investment committee, preferably a small group with high trust. He pays attention to people who inconvenience themselves to do the right thing, and to people who lie. Fewer decisions and slower decisions lead to fewer errors. In investing, good enough is good enough. He is also willing to let other people be wrong.
 
 Part of the [[sources|source index]].

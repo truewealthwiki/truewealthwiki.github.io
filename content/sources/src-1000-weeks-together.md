@@ -6,15 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-06-18.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published June 18, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/1000-weeks-together)
 
-## Key points
+## Summary
 
-- Runs athletic life with 1000-Day Pacing; 1000-day anniversary Jan 2025. June 2024 anniversary of meeting wife. Rich Roll conversation.
-- First marriage ended in divorce; "Don't get divorced, again" fear-based but useful for difficult identity changes.
-- Later better theme: TOGETHER. Build, share, enjoy, figure out, deal with setbacks together. Together is goal, method, benefit. Filter: will this move us together? can we share? Benefits of together from truly awful situations: insolvencies, deaths, kids in hospital. "We will deal with it, together." Challenges opportunities to strengthen relationship.
-- Methodist minister: marriage like being inside a house on fire, no doors, no windows, nobody coming; figure it out together.
+In June 2024, Gordo was running his athletic life on 1,000-Day Pacing, with the 1,000-day mark approaching in January 2025. June also marked an anniversary of meeting his wife.
+
+After his first marriage ended in divorce, his motivation was largely fear of getting divorced again. That fear-based motivation was still useful for making difficult changes to his identity. Later he found a better theme: together. The couple builds, shares, enjoys, figures things out, and deals with setbacks together. Together is the goal, the method, and the benefit. He asks whether a choice will bring them together and whether they can share it.
+
+Facing very difficult situations together strengthened the relationship. His response to challenges is "We will deal with it, together," and he sees challenges as opportunities to strengthen the marriage. He recalls a minister describing marriage as being inside a house on fire with no way out and no one coming to help, so the couple has to figure it out together.
 
 Part of the [[sources|source index]].

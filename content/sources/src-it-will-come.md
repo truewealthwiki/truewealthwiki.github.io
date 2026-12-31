@@ -6,17 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-07-30.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published July 30, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/it-will-come)
 
-## Key points
+## Summary
 
-- Alpe d'Huez triathlon age group. Hellemans May 2023: painful first months after long break for older age groupers; "if you are bloody minded enough, it will come." Year away from training properly.
-- Applies broadly. Friend stopping drinking so doesn't die young. Replace the habit; learn how. At 55 begin becoming golden oldie. New input from outside environment helpful.
-- Clueless about baggage; lost confidence in ability to change. Late 40s setbacks beat him down; gave up competitive sport, glad not other areas. "Quitting can be contagious." Parenting: expert advice, new skills. "Setbacks feel unique, they are not." Good teachers, patience, support network.
-- Can't predict when easier; easier not easy. Persist. Notice good moments.
-- Simple actions: parenting don't act on anger, deescalate, persist; sport consistency as protocol, persist; substances don't use, persist. Improve metabolic health to reduce dementia risk. What's YOUR framing?
-- Reluctant to ask for help; right person life changing. Tweet after Winter Olympics started journey back to top of amateur racing. Dad advice from doc he coached: lost 60 pounds. Small changes large impacts compounded. Lost faith in self-direction; restoring begins by keeping small promises.
+Gordo recalls advice that the first months back after a long break can be painful for older age-group athletes, but that persistence pays off. The same applies more broadly, for example to a friend who gave up drinking. Replacing a habit and learning how to do so helps. At 55, he was beginning to become the older person he wanted to be, and new input from outside helps.
+
+People can lose confidence in their ability to change. Setbacks in his late 40s wore him down, and he gave up competitive sport. "Quitting can be contagious." New advice and new skills helped with parenting. "Setbacks feel unique, they are not." Good teachers, patience, and a support network make a difference. You can't predict when things will get easier, and easier doesn't mean easy, so persist and notice good moments.
+
+His simple actions are, for parenting, not acting on anger and de-escalating; for sport, consistency; and for substances, avoiding them, while persisting in each. He used to be reluctant to ask for help, but the right person can change a life. Restoring faith in your ability to direct your life begins with keeping small promises to yourself.
 
 Part of the [[sources|source index]].

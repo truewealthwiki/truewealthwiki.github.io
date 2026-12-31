@@ -6,15 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-02-28.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published February 28, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/core-capital-part-two)
 
-## Key points
+## Summary
 
-- Around 40th birthday: sudden unemployment, unexpected liability, large balance sheet write off. Attorney recommended trusts and estates lawyer; placed equivalent of Core Capital into a trust; reviewed will and estate documents. Document wishes if you have any assets.
-- Single adult Core Capital: cash reserve, place to live for free. As husband and father: also financial security for wife, debt-free education for kids. Components: cash reserve, two-unit rental property, 529 college accounts, balanced portfolio.
-- Real estate as insurance: two-unit property downtown Boulder, cash positive from day one, development option. Insurance option: if both incapacitated and balance sheet wiped out, kids could move in, rent back unit, live for free; sufficient to deliver debt-free education. If only he incapacitated, security for wife.
-- Instead of vacation home and life insurance: investment property provides income. "Instead of allocating capital to elevate lifestyle, I made an investment that generates cash flow. The cash flow allowed us to spend more TIME with our kids when they were young." Paying family in time since 2010; time used to build family's human capital.
+Around his 40th birthday, Gordo faced sudden unemployment, an unexpected liability, and a large write-off on his balance sheet. His attorney recommended a trusts and estates lawyer. Gordo placed the equivalent of his Core Capital into a trust and reviewed his will and estate documents. He advises anyone with assets to document their wishes.
+
+As a single adult, his Core Capital consisted of a cash reserve and a place to live for free. As a husband and father, it also included financial security for his wife and a debt-free education for his children. The components were a cash reserve, a two-unit rental property, 529 college accounts, and a balanced portfolio.
+
+The rental property, in downtown Boulder, served as insurance. It was positive in cash flow from the first day and had potential for development. If both parents became incapacitated and lost their savings, the children could move in and rent out the other unit. If only Gordo became incapacitated, it would provide security for his wife. Instead of buying a vacation home or life insurance, he bought this investment property. "Instead of allocating capital to elevate lifestyle, I made an investment that generates cash flow. The cash flow allowed us to spend more TIME with our kids when they were young." Since 2010 he has paid his family in time, and that time has gone into building the family's human capital.
 
 Part of the [[sources|source index]].

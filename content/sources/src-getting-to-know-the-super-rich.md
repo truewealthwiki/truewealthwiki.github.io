@@ -6,17 +6,12 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-10-09.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published October 9, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/getting-to-know-the-super-rich)
 
-## Key points
+## Summary
 
-- Being vs feeling rich. Volunteering at hospice care center after grandmother died; grateful.
-- Death useful part of wealth education.
-- Fractional Level 6 experiences purchasable. Perks won't satisfy. Try them before dedicating best years.
-- One shot at young families. Physical reality at 56 ties to eject button at 31.
-- Learn how to sail: get skilled, get word out. Try before you buy.
-- Game respects game: become world-class in niche, write about it.
+Gordo distinguishes being rich from feeling rich. After his grandmother died, volunteering in hospice care made him grateful, and he considers thinking about death a useful part of a wealth education. Brief experiences of the highest levels of wealth can be bought, but perks don't bring lasting satisfaction. He suggests trying such experiences before dedicating your best years to them. You get only one chance at the years when children are young. Learning to enjoy an activity also means learning the skill, and it is better to try something before buying into it. Becoming very good in a niche and writing about it earns respect from others in that niche.
 
 Part of the [[sources|source index]].

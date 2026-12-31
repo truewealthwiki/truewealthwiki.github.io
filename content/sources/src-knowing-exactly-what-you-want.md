@@ -6,16 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-07-25.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published July 25, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/knowing-exactly-what-you-want)
 
-## Key points
+## Summary
 
-- First retirement at 31; retired two more times over 23 years; discovered part time better option. Questions on dream job, marriage, fitness, kids, schedule, work, pay. Tackle one at a time; no more than three criteria per item.
-- Knows exactly what seeking: sport, relationships, spouse, kids and family, work, schedule. "Clarity Enables Consistent Action." Decisive action, comfort with no thank yous, wisdom to yield, understand what motivates others.
-- Dead ends: 1990-2000 job he loved, saved, plotted escape, left. Realizing wrong place is useful; start planning escape. Young people discover where they don't fit.
-- Find your fit took a decade. Two years later won Ultraman Hawaii; five years later married; eight years later new country triathlon coach. "If you think you're on the wrong path then congratulations."
-- Dead end habits: "My job wasn't my issue. My issue was me." Constant external dissatisfaction has internal cause. Without addressing internal issues, same guy in different location.
+Gordo first retired at 31 and retired two more times over the next 23 years, before discovering that part-time work suited him better. He suggests asking detailed questions about a dream job, marriage, fitness, children, schedule, work, and pay, tackling one area at a time and choosing no more than three criteria for each. He knows what he wants in sport, relationships, a spouse, children and family, work, and his schedule. "Clarity Enables Consistent Action," he writes. Clarity brings decisive action, comfort with saying no, the wisdom to yield, and an understanding of what motivates others.
+
+From 1990 to 2000 he loved his job, saved money, planned his escape, and left. Realizing you are in the wrong place is useful, because it lets you start planning a way out. It took him about a decade to find his fit: two years after leaving finance he won Ultraman Hawaii, five years after leaving he married, and eight years after leaving he was coaching triathlon in a new country. "If you think you're on the wrong path then congratulations."
+
+He also points inward: "My job wasn't my issue. My issue was me." Constant dissatisfaction with outside circumstances can have an internal cause, and without addressing it, a person remains the same in a different location.
 
 Part of the [[sources|source index]].

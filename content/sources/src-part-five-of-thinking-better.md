@@ -6,18 +6,14 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-04-29.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published April 29, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/part-five-of-thinking-better)
 
-## Key points
+## Summary
 
-- Red flags: anxiety, breakdown/illness/injury, relationship failure, anger, ill health, drama.
-- Setbacks contain useful information.
-- Beliefs: daily exercise; stay away from angry or unstable people; one positive step daily; share experiences in best environments; build the library.
-- Trouble when seeking external validation, when achievement became identity (2013).
-- Values drive beliefs, beliefs drive actions, actions drive outcomes.
-- Journal prompt: I need more….
-- Identity diversification as a hedge: option to drop a subculture.
+Gordo treats anxiety, breakdown, illness or injury, relationship failure, anger, poor health, and drama as red flags. Setbacks contain useful information.
+
+His guiding beliefs are to exercise daily, stay away from angry or unstable people, take one positive step daily, share experiences in the best environments, and build a library of knowledge. He ran into trouble when he sought external validation and when his achievements became his identity. Values drive beliefs, beliefs drive actions, and actions drive outcomes. A useful journal prompt is to complete the sentence "I need more…" Diversifying your identity is a hedge, because it leaves you the option to leave one group.
 
 Part of the [[sources|source index]].

@@ -6,16 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-02-04.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published February 4, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/the-next-1000-days)
 
-## Key points
+## Summary
 
-- Jan 2025 completed first 1,000-day block. Template: one new habit at a time; set bar low; hit daily; remove what causes misses; sort specifics later; experienced mentors; surge when favorable.
-- Ambitious goals motivate and keep mind from negative obsessions. Lifestyle is the win, not the goal. Think bigger.
-- Goal: world-best times in 60+ age group. Distant, belief, uncertainty, energetic peers.
-- Middle age starts mid-40s; stepped away from elite competition around 40; put energy into family, 10+ year payoff. Underestimate return from investing time with young children.
-- Old age starts around 60.
+In January 2025, Gordo completed his first 1,000-day block. His template is to add one new habit at a time, set the bar low, meet it daily, remove what causes misses, sort out the specifics later, learn from experienced mentors, and push harder when conditions are favorable.
+
+Ambitious goals motivate and keep the mind from dwelling on negative obsessions. The lifestyle is the real win, not the goal itself, and he encourages thinking bigger. His own distant goal involved world-best times in an older age group, supported by belief and energetic peers.
+
+He places the start of middle age in the mid-40s. He stepped away from elite competition around 40 and put his energy into his family, which paid off more than ten years later. People underestimate the return from investing time with young children.
 
 Part of the [[sources|source index]].

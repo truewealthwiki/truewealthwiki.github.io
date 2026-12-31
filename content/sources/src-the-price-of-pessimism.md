@@ -6,16 +6,14 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-12-03.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published December 3, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/the-price-of-pessimism)
 
-## Key points
+## Summary
 
-- Past is sunk cost. Watch externally directed blame.
-- When was the last time I was optimistic? What is one good thing...?
-- Reduced media consumption; expanded circle to smart people who disagreed.
-- Pessimism is a filter that moves us away from desired life; OK short-term coping, disaster long term. Don't try to save a pessimist; replace with people who support mission.
-- Always be speaking to the person you wish to attract.
+Drawing lessons from November 2016, Gordo treats the past as a sunk cost and watches for a tendency to blame others. He asks himself when he last felt optimistic and names one good thing. He reduced his media consumption and expanded his circle to include smart people who disagreed with him.
+
+Pessimism is a filter that moves people away from the life they want. It can be a short-term way of coping but is harmful in the long term. Rather than trying to save a pessimist, spend time with people who support your mission. He suggests always speaking as if to the person you wish to attract.
 
 Part of the [[sources|source index]].

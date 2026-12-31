@@ -6,17 +6,18 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-12-12.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published December 12, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/lessons-from-striving)
 
-## Key points
+## Summary
 
-- Defining success with respect to others is self-limiting. Son asked if imaginary younger brother would be faster; laughed; competed with everyone until kids arrived.
-- Enduring: academics deep understanding of math, finance, accounting; finance core capital and skill to manage capital; sport slowing aging. Nothing to do with relative results; available regardless of circumstances; don't require competition. Questions: will benefits endure? life next year and decade? source of satisfaction?
-- Choosing actions, not chasing outcomes: about actions not other people; doing our best not specifics; don't set time limit; childlike curiosity. NOT-to-do: don't evaluate based on others, don't set external targets, don't set timeframe. SMART better applied to system not outcome. Exceeded initial best case. S.A.D. goals: Simple, Actions, Daily.
-- Enjoy the process: build or join team of people we like; pick up attributes of peers. Keep what works; inventory strengths; household: sleep, nutrition, simplicity, patience in execution, two engaged parents.
-- Relationships: 2024 20th anniversary of meeting wife; benefits of 20-year relationship only by spending 20 years. Do something fun together.
-- 1,000 Day Pacing: in 30s enough experience to know life we'd like and people to spend time with. Mindset to patiently and relentlessly maintain focus on building that life. Times to put desires aside. Listen to voice pointing to true nature. Learn and document; core values of younger self ring true.
+Defining success in relation to other people is self-limiting. Gordo competed with everyone until his children arrived. The lasting benefits of his efforts had nothing to do with relative results: academics gave him a deep understanding of math, finance, and accounting; finance gave him Core Capital and the skill to manage capital; and sport is slowing his aging. These benefits are available regardless of circumstances. He asks whether the benefits will endure, what life will be like next year and in a decade, and where his satisfaction comes from.
+
+He chooses actions rather than chasing outcomes. His goals are about what he does, doing his best, and following childlike curiosity, without a time limit. He doesn't evaluate himself against others or set external targets. Detailed goal setting works better when applied to a system than to an outcome. His preferred goals are simple, based on actions, and daily. The results exceeded his initial best case.
+
+To enjoy the process, build or join a team of people you like, and pick up their good attributes. Keep what works and take stock of your strengths. At home, his family relies on sleep, nutrition, simplicity, patience in execution, and two engaged parents. Writing in late 2023, he noted that the next year would mark 20 years since he met his wife, and he recommends doing something fun together.
+
+**1,000-Day Pacing:** By his 30s, Gordo had enough experience to know the life he would like and the people he wanted to spend it with. The mindset he adopted was to patiently and relentlessly maintain focus on building that life, sometimes setting other desires aside. He listens to the voice that points to his true nature, and he learns and documents as he goes. The core values of his younger self still ring true.
 
 Part of the [[sources|source index]].

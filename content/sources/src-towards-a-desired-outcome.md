@@ -6,16 +6,18 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-04-23.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published April 23, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/towards-a-desired-outcome)
 
-## Key points
+## Summary
 
-- Desired outcome for family; step outside budget. Family values statement: providers for themselves and dependents. Clear ultimate outcome, noise falls away.
-- When rested: equip ourselves with skills to self-direct; let everyone experience benefits and natural consequences of choices. Applies up and down family tree, not only children. Eat, act, say as they choose; learn from natural consequences. Removes "but you told me to."
-- Life skills: choices worked well, where belong, transformational, disasters. At 55 lived every poor choice of ancestors through own choices; fastest way to learn. Notice natural talents, then try.
-- Nothing at the finish line: daily exercise transformational for every member, separate from outcome. Reasons vary; benefit all and none. Achieving everything means keep going. Applies beyond exercise.
-- Finding our people: best non-financial decisions. Aside from spouse, everyone comes and goes; we become the people we hang out with. "The best decision I made was marrying a kind athlete with high standards." Tilting odds is environmental management.
+To see the desired outcome for a family, Gordo steps outside the budget. His family's values statement says that all members should provide for themselves and their dependents. When the ultimate outcome is clear, the noise falls away.
+
+When he is rested, his aim is to equip everyone with the skills to direct their own lives and to let everyone experience the benefits and natural consequences of their choices. This applies throughout the family tree, not only to children. Natural consequences remove the complaint that someone else told them what to do.
+
+He reviews his own life choices to see which worked well, which were transformational, and which were disasters, and he suggests noticing natural talents and then trying new things. There is nothing waiting at the finish line. Daily exercise transformed every family member, for different reasons and apart from any particular outcome.
+
+His best nonfinancial decisions were about finding his people. Aside from his spouse, people come and go, and we become like the people we spend time with. "The best decision I made was marrying a kind athlete with high standards." Tilting the odds in your favor is largely a matter of managing your environment.
 
 Part of the [[sources|source index]].

@@ -10,15 +10,19 @@ updated: 2026-12-30
 
 [Live Long & Prosper on Amazon](https://www.amazon.com/dp/B0HV5M6GKL) · [Book page on True Wealth](https://truewealth.substack.com/p/live-long-and-prosper)
 
-## What the book covers
+## Summary
 
-- Gordo wrote the first edition in six weeks after a bike accident on October 24, 2011. He describes the book as a life insurance policy against early death, written so his thinking would be available to his family ([[src-preface-to-the-second-edition]], [[src-live-long-and-prosper-part-one-self]]).
-- **Part One: Self.** What a life with meaning is, and how to create one. This is where Gordo describes the personal planning framework he used during a two-month sabbatical about 10 years into his first career, and his first Top Ten List, written in March 2000. He says the list is not a road map; making the themes visible gives clarity for daily decisions. A year later he had ticked seven of the 10 items. See [[the-top-ten-list]].
-- **Part Two: Health, Wealth & Change.** Creating a personal longevity plan, mood management, and how he fools himself. See [[health-as-wealth]] and [[thinking-better]].
-- **Part Three: The Inner Circle.** Healthy relationships, family planning, pregnancy, birth and babies, and coping with kids. See [[marriage]] and [[parenthood]].
-- **Part Four: Business & Finance.** Financial health, protecting yourself from fraud, buying real estate, yield shifts and risk, negotiating, and high stakes. See [[core-capital]] and [[real-estate-and-where-to-live]].
-- **Epilogues.** An epilogue from 2012 and a new epilogue from 2026.
-- **Appendices.** Top Ten Lists (three of his lists, from March 2000 to November 2011), Useful Questions, Virtues, Seeking Purpose, Expense Headers, and a Review Template. See [[reviews-and-planning]].
+Gordo wrote the first edition in six weeks after a bike accident on October 24, 2011. He describes the book as a life insurance policy against early death, written so that his thinking would be available to his family ([[src-preface-to-the-second-edition|Preface to the Second Edition]], [[src-live-long-and-prosper-part-one-self|Live Long & Prosper, Part One: Self]]).
+
+**Part One: Self:** This part asks what a life with meaning is and how to create one. Gordo describes the personal planning framework he used during a two-month sabbatical about 10 years into his first career, and his first Top Ten List, written in March 2000. The list isn't a road map; making its themes visible gives clarity to daily decisions. A year later he had completed seven of the 10 items. See [[the-top-ten-list|The Top Ten List]].
+
+**Part Two: Health, Wealth & Change:** This part covers creating a personal longevity plan, managing mood, and the ways he fools himself. See [[health-as-wealth|Health as Wealth]] and [[thinking-better|Thinking Better]].
+
+**Part Three: The Inner Circle:** This part covers healthy relationships, family planning, pregnancy, birth and babies, and coping with children. See [[marriage|Marriage]] and [[parenthood|Parenthood]].
+
+**Part Four: Business & Finance:** This part covers financial health, protecting yourself from fraud, buying real estate, yield shifts and risk, negotiating, and high-stakes decisions. See [[core-capital|Core Capital]] and [[real-estate-and-where-to-live|Real Estate and Where to Live]].
+
+The book ends with an epilogue from 2012 and a new epilogue from 2026. Its appendices contain three of his Top Ten Lists from March 2000 to November 2011, useful questions, virtues, a section on seeking purpose, expense categories, and a review template. See [[reviews-and-planning|Reviews and Planning]].
 
 ## Related True Wealth posts
 

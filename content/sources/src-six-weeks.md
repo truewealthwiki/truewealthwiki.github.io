@@ -6,15 +6,14 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-03-18.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published March 18, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/six-weeks)
 
-## Key points
+## Summary
 
-- Boss's summer stack: 80% worked itself out. Very little we pay attention to can be influenced.
-- Foundational to parenting: courage to let things go wrong.
-- Signal vs noise. 30-day test for small items; up to six months for major decisions; years and decades for family strategy.
-- Six weeks: note calendar; if persists, write action plan of YOUR actions. If calendar packed with irritations, problem is where attention is focused.
+One of Gordo's former bosses stacked work and found that 80% of it worked itself out. Very little of what we pay attention to is something we can influence. Letting things go wrong is foundational to good parenting.
+
+Gordo distinguishes signal from noise. For small items he uses a 30-day test, for major decisions up to six months, and for family strategy he thinks in years and decades. If an issue persists, he notes it on the calendar for six weeks later, and if it still remains, he writes a plan for his own actions. If a calendar is packed with irritations, the problem is where attention is focused.
 
 Part of the [[sources|source index]].

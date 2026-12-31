@@ -6,17 +6,18 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-09-26.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published September 26, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/goals-and-roles)
 
-## Key points
+## Summary
 
-- Family meeting to reduce conflict: share goals, discuss goals, discuss how we help each other; gentle reminders about areas not his role. Most day-to-day conflict has zero to do with goals.
-- Some world champions tell nobody their goals; respect that. Ways to surface goals: tell myself, write down, say out loud, tell someone, family, everyone, internet. At minimum write them down.
-- His wife's goals: bring kindness to the house, strong marriage, provide strong food.
-- Toddlers: "If we create a belief system where we need constant harmony/serenity then we are putting our 'success' in the hands of the least mature person we encounter." Resolution: stay below my limit; focus on not being part of the problem; accept offering best self is all I can do. Cuts drama in half.
-- Toxic beliefs: it's fun to be rude; everybody fights; you're here to serve me. Kids need to change those beliefs to have adult relationship with him.
-- Parent role: emotional support, unconditional positive regard, shape the environment, set the standard, skills. His wife and he differ in application; his loyalty is to his wife, family, and overall goals. Clarified what didn't fit kids' goals: maid service, randomly changing plan, car service, continuous housework, accept whatever kids dream up. Helping that way wouldn't help; ready to take care of themselves. Saying no (addiction). 11 yo: will you take care of me when sick, love me though flawed? Of course.
+Gordo uses family meetings to reduce conflict. Each person shares their goals, the family discusses them, and members talk about how they can help each other. He also gives gentle reminders about areas that aren't his role. Most day-to-day conflict, he finds, has nothing to do with anyone's goals.
+
+Some world champions tell nobody their goals, and he respects that. Goals can be kept to yourself, written down, said aloud, or shared with one person, the family, or everyone. At a minimum, he recommends writing them down.
+
+With toddlers, expecting constant harmony is unrealistic: "If we create a belief system where we need constant harmony/serenity then we are putting our 'success' in the hands of the least mature person we encounter." His approach is to stay below his limit, focus on not being part of the problem, and accept that offering his best self is all he can do.
+
+He wants his children to move away from beliefs that being rude is fun, that everybody fights, or that other people exist to serve them. The parent's role is to give emotional support and unconditional positive regard, shape the environment, set the standard, and teach skills. Gordo and his wife sometimes apply these ideas differently, and his loyalty is to his wife, his family, and their overall goals. He doesn't see his role as providing maid service, changing plans randomly, driving children everywhere, doing endless housework, or accepting whatever the children dream up. That kind of help wouldn't prepare them to take care of themselves, while love and care remain unconditional.
 
 Part of the [[sources|source index]].

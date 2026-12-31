@@ -6,13 +6,12 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-02-18.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published February 18, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/looking-forward)
 
-## Key points
+## Summary
 
-- Book publishing workflow. Looking forward is a habit that helps current vibe.
-- Plans to train a personal AI in his 60s. Vision 2030: FSD and satellite comms, travel pods. Save everything; 25 years of writing.
+Gordo describes his workflow for publishing books. Looking forward is a habit that improves his current mood. He imagines what technology may allow by 2030, including self-driving vehicles and satellite communications, and he plans to make use of his 25 years of saved writing. His principle is to save everything.
 
 Part of the [[sources|source index]].

@@ -6,17 +6,12 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-07-17.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published July 17, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/creating-a-vibe-shift)
 
-## Key points
+## Summary
 
-- Cocktail parties started two years earlier to engage with people.
-- Goal inflation across 1,000-day campaign. Desire not bad; watch where desires lead.
-- Journey is not about the goal; we are not our goals; free to change approach.
-- Learning, creativity, connection hallmarks of healthy game. Define what not willing to do.
-- Marriage vow: I will never knowingly hurt you. Sport: I will never knowingly hurt myself.
-- Transitions: document experience, schedule a party, document what's next.
+Gordo had begun hosting cocktail parties two years earlier to connect with more people. During a 1,000-day campaign, his goals grew larger. Desire isn't bad, but it is worth watching where desires lead. The journey isn't about the goal, we aren't our goals, and we are free to change approach. Learning, creativity, and connection are signs of a healthy pursuit, and it helps to define what you aren't willing to do. His limits are his promises never to knowingly hurt his wife or himself. For transitions, he documents the experience, schedules a party, and writes down what comes next.
 
 Part of the [[sources|source index]].

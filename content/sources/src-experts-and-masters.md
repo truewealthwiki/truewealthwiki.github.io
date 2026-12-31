@@ -6,16 +6,12 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2026-09-24.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published September 24, 2026.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/experts-and-masters)
 
-## Key points
+## Summary
 
-- Diversity of thought. Truly diverse team drives each other crazy.
-- Clueless essential for better thinking; mute angry and constantly negative.
-- Experts obsessed with being right, struggle to update. Don't expect to convince an expert.
-- Masters change minds and iterate toward performance. Masters don't spend energy justifying themselves.
-- Binge-listen podcasts by a master, choose one core concept, make it a habit.
+Gordo values diversity of thought, even though a truly diverse team can drive its members crazy. People with different and even uninformed views can improve thinking, but he mutes those who are angry and constantly negative. Experts tend to be obsessed with being right and struggle to update their views, and he doesn't try to convince them. Masters change their minds, keep improving their performance, and don't spend energy justifying themselves. To learn from a master, he suggests listening to many of their podcasts, choosing one core concept, and making it a habit.
 
 Part of the [[sources|source index]].

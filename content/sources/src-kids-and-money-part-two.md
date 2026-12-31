@@ -6,17 +6,18 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-01-31.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published January 31, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/kids-and-money-part-two)
 
-## Key points
+## Summary
 
-- Each generation and individual must decide own definition of success. Parents passed unfinished dreams to you; you to your kids.
-- Questions: Am I successful? What do my actions say about my values? Can I write down my definition of success? Talk about values years before college/career. "What is Living Well?" No wrong answers. Kids pay most attention to choices I make. Money and success addictive; don't set next generation up for lifetime of consumption.
-- Most useful part of degree: financial accounting, programming, mathematics. Learned profession on the job. "We learn by doing work, for the best people we can find." Apply TIME to expose kids to best people. Maybe focusing on wrong variable: money.
-- kid can save on top; Bank of Dad pays 10% APR. Ten years playing. One kid figures out compounding, they teach each other. Purpose: emotional attachment to compounding. Give it years.
-- Two types of spending: investment spending (from the bank) needs Mom & Dad approval; earned income spending: parents have no veto. Mirrors world: business spending governed by investment committee; personal by personal choice. Let mistakes happen, let kids feel pain of poor choices, share stories of own errors. No taboo topics.
-- "By reducing your financial obligations, you make it easier to spend TIME with your family."
+Each generation and each individual must decide their own definition of success. Parents pass down their unfinished dreams, and those who receive them can pass them on to their own children. Gordo suggests asking whether you are successful, what your actions say about your values, and whether you can write down your definition of success. Families should talk about values years before college or career decisions, and asking "What is Living Well?" has no wrong answers. Children pay the most attention to the choices their parents make. Because money and success can be addictive, parents shouldn't set the next generation up for a lifetime of consumption.
+
+The most useful parts of Gordo's degree were financial accounting, programming, and mathematics, but he learned his profession on the job. "We learn by doing work, for the best people we can find." Parents can use their time to expose children to the best people, rather than focusing on money.
+
+In the Allowance Game, children can add their own savings, and the Bank of Dad pays 10% annual percentage rate (APR). The family played for ten years. Once one child understood compounding, the children taught each other. The purpose is to build an emotional attachment to compounding, and the game needs years to work.
+
+Gordo separates two kinds of spending. Investment spending from the family bank needs both parents' approval, while children can spend their earned income without a parental veto. This mirrors adult life, where an investment committee governs business spending and personal choice governs personal spending. He lets children make mistakes and feel the cost of poor choices, shares stories of his own errors, and keeps no topic off limits. His conclusion is "By reducing your financial obligations, you make it easier to spend TIME with your family."
 
 Part of the [[sources|source index]].

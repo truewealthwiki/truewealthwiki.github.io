@@ -12,14 +12,12 @@ updated: 2026-12-30
 - [Part 2: From The Inside](http://feelthebyrn.blog/2022/04/21/live-like-a-billionaire-from-the-inside/) (April 21, 2022)
 - [Part 3: Risk Preference and Life Lessons](http://feelthebyrn.blog/2022/04/28/live-like-a-billionaire-risk-preference-and-life-lessons/) (April 28, 2022)
 
-## Key points
+## Summary
 
-- The best parts of life among the well-adjusted rich, a small circle of kind and competitive people who tell you the truth and shared outdoor experiences with them, do not require assets. They require control of your schedule, knowing where you want to go, and access to the people you want to become.
-- Earn mentors by embodying their teaching: go to them, show how they helped, listen, and then go away and do it.
-- Learn from the best, then share it freely and widely.
-- Choose your reference set deliberately. The world has an incentive to tell us what we want to hear, even more so if you are rich, so keep close relationships who share the truth rather than an entourage.
-- Group risk rises to the most risk-tolerant member. Gordo's investment committee follows the rule "most conservative carries the decision."
-- Know when you have learned enough and opt out. With young kids, he chose to put more time into his family.
-- There is nowhere to get to. Best Days are shared outdoor experiences with a small number of close friends, and with his wife and kids he could create his own inner circle.
+The best parts of life among what Gordo calls the well-adjusted rich are a small circle of kind, competitive people who tell you the truth, and shared outdoor experiences with them. None of this requires great wealth. It requires control of your schedule, knowing where you want to go, and access to the people you want to become.
+
+Gordo earned mentors by putting their teaching into practice: he went to them, showed how they had helped him, listened, and then did what they suggested. He learned from the best and shared what he learned freely and widely.
+
+He recommends choosing your reference group deliberately. The world has an incentive to tell people what they want to hear, especially rich people, so keep close relationships with people who share the truth rather than gathering an entourage. A group's risk tends to rise to that of its most risk-tolerant member, which is why Gordo's investment committee follows the rule that the most conservative view carries the decision. When you have learned enough, it is fine to leave; with young children, Gordo chose to put more time into his family. He concludes that there is nowhere to get to. His best days are shared outdoor experiences with a small number of close friends, and with his wife and children he built his own inner circle.
 
 Part of the [[sources|source index]].

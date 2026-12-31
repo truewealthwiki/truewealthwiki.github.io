@@ -6,17 +6,20 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-02-27.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published February 27, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/family-wealth-2024)
 
-## Key points
+## Summary
 
-- Tax season reviews income, expenses, cash flows at individual, couple, family, multigenerational, consolidated levels. Balance today and tomorrow, near and far, self, marriage, family.
-- Great Recession: 2009 unemployed; reduce family spending and tap income; 2010 purchase investment properties; 2012/2013 downsize and move. Got right: cut expenses quickly and dramatically; changed balance sheet slowly and deliberately. Changes bought future selves time.
-- Four stages: Crazy Years (babies, preschoolers), School Years, High School Years (teen athletic calendars), Transition to Empty Nesters. "I'm grateful I didn't build a portfolio to suit any of those periods." "Family life is temporary, and often stressful => these are poor conditions for constructing a portfolio." Downsized asset side; dismantling cost base built since Great Recession.
-- 2009-2013 willing to spend to bridge lifestyles: large house to small rental to family house; psychological trick; worth rental income. Last two years changed allocation of time: writing business, public life, triathlon, spent to protect time, thought through next five years. Realized placing pressure on himself to provide things not valued by family; things in future for people able to take care of themselves.
-- Winter 2019/2020 season rental at Vail, ski club, 100+ days snow. 2024 indoors: pool, treadmill, bike; in town due to kids. Simplified life feels better. Why: vibe (same room as Olympians; associating with excellence lifts us), drive (removed #1 trigger: sitting behind wheel), mission (reference book; SuperVet fitness), connection (mentors), service (help others weekly; Arnold "Being Useful").
-- Family meeting agenda: where spending money? what is living well? spending aligned? how often drive over an hour, fly, spend more than \$X,000 on trip, separate Mom and Dad? screen time guidelines.
+During tax season, Gordo reviews income, expenses, and cash flows for individuals, the couple, the family, and multiple generations. He balances today and tomorrow, near and far, and himself, his marriage, and his family.
+
+In the Great Recession, he lost his job in 2009, so the family reduced spending and made use of its income. In 2010 he bought investment properties, and in 2012 and 2013 the family downsized and moved. What he got right was cutting expenses quickly and dramatically while changing the balance sheet slowly and deliberately. Those changes bought his future self time.
+
+He divides family life into four stages: the early years with babies and preschoolers, the school years, the high school years dominated by teenage athletic calendars, and the transition to an empty nest. "I'm grateful I didn't build a portfolio to suit any of those periods." "Family life is temporary, and often stressful," which makes it a poor time to construct a portfolio. He reduced his assets and the costs he had built up since the Great Recession.
+
+Between 2009 and 2013 he was willing to spend money to ease the transition from a large house to a small rental and then to a family house. In the two years before this post, he changed how he spent his time, focusing on his writing business, a public life, and triathlon, and he spent money to protect his time. He realized he had been pressuring himself to provide things his family didn't value, or to provide future things for people who could take care of themselves.
+
+Over time he simplified his activities. A winter spent mostly skiing gave way to swimming, treadmill sessions, and cycling in town because of his children's schedules, and the simpler life felt better. He explains the change through atmosphere, drive, mission, connection, and service. Being around excellent people lifts us, reducing driving removed his biggest trigger, and helping others weekly gave him a sense of being useful. His family meeting agenda asks where the family spends money, what living well means, whether spending is aligned with that, and how often the family drives long distances, flies, takes expensive trips, or separates the parents, along with guidelines for screen time.
 
 Part of the [[sources|source index]].

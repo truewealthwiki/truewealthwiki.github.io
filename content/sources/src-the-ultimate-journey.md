@@ -6,12 +6,12 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-09-12.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published September 12, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/the-ultimate-journey)
 
-## Key points
+## Summary
 
-- Enduring themes: career, athletics, family, marriage, social recognition, financial stability. Hunch most are passing time, avoiding deeper reality. Half of family tree lives into 80s. Watched time strip status, wealth, fruits of labors away; absorbing this is freeing. Generational renewal; emphasis on legacy via teaching. "Dying with style" is ultimate journey. Gift: letting families know there isn't anything to worry about.
+Gordo lists themes that have endured through his life: career, athletics, family, marriage, social recognition, and financial stability. He suspects that most people spend much of their time passing time and avoiding deeper realities. Having watched time strip away status, wealth, and the fruits of people's labor, he finds that accepting this is freeing. Generations renew themselves, and he puts his emphasis on leaving a legacy through teaching. He calls dying with style the ultimate journey, and one gift of that journey is letting your family know there is nothing to worry about.
 
 Part of the [[sources|source index]].

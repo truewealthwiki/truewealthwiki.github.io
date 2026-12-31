@@ -6,16 +6,14 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-01-07.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published January 7, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/an-appeal-to-self-interest)
 
-## Key points
+## Summary
 
-- Talented people shy away from sustained effort with uncertain payoff.
-- Daughter blew a semester in grade nine after missed classes for swim. Fix: communicate with supervisor, get instruction, complete assignments. Performance is a result of choices; performance is not a root cause.
-- Silver medals have merit. A, B, C goals.
-- Minimum bar: B in every class to miss school. Low bar done daily is favorite tactic. When not hitting goals, lower the bar to stay in the game.
-- Motivate with appeal to self-interest, connected to self-image. No threats. She found B average needed for programs and owned it. Right teacher matters. She decided to do the work; ended with all As and one B.
+Talented people sometimes shy away from sustained effort when the payoff is uncertain. Gordo describes helping a child whose schoolwork suffered after missed classes. The solution was to communicate with teachers, get the instructions, and complete the assignments. Poor performance is a result of choices, not a root cause.
+
+Silver medals have merit, and setting A, B, and C goals leaves room for that. His favorite tactic is a low bar done every day. When you aren't reaching your goals, lower the bar to stay in the game. He motivates by appealing to self-interest connected to self-image, without threats. The child eventually took ownership of the work, and the right teacher also made a difference.
 
 Part of the [[sources|source index]].

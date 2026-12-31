@@ -6,16 +6,18 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-04-02.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published April 2, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/maintaining-health-in-stressful-times)
 
-## Key points
+## Summary
 
-- Maintaining health and body composition took fraction of time spent on elite performance. Chronic endurance: exercising all the time, always tired, desire for chronic weight loss; bodies break down gradually, then suddenly.
-- Better health needs less of something else. Sleep: go to sleep when kids do (or two hours earlier). Wake before kids. Start every day with a win. Years to make habit; swapped evening beers for morning coffee. When stress high, doesn't matter what you do: move body, get the win. Short-term felt better, healthier, more pleasant. Long-term kept options open; took ten years.
-- Buddy with 4 kids: just don't get fat; drink less. Hellemans chapter Lifelong Health, Basic Fitness, 12-hour weekly commitment; 2011-2021 hit minimum most weeks; crazy times 6-8 hours.
-- Tips: strength training helpful for anger management; home gym time efficient. Wish went easier with cardio; 2022 metabolic fitness awful; going harder than required. More movement; no long periods sitting; discounted low heart rate movement, was wrong. Eliminate sugar, starch, ultra-processed. Giant salad every day; not eating doesn't work. Two years after a decade, recaptured everything.
-- Mindset: life created by belief system; stress from conflict between perceived reality and belief system. Source inside us. Core beliefs: look a certain way, train a certain amount, winning makes happy, money makes happy. Wrong. Awareness, then create a game where I feel like I am winning.
+Maintaining his health took Gordo a fraction of the time he had spent on elite performance. He describes chronic endurance as exercising all the time, always being tired, and always wanting to lose weight, until the body breaks down gradually and then suddenly. Better health often means doing less of something else.
+
+For sleep, he went to bed when his children did, or about two hours earlier than before, and woke before them. He starts every day with a win. It took years to build habits, and he swapped evening beers for morning coffee. When stress is high, what matters is moving your body and getting a win. This made him feel better and more pleasant in the short term and kept his options open over the long term.
+
+He describes a basic fitness approach of about 12 hours a week, which he usually met from 2011 to 2021, dropping to six to eight hours in especially busy times. He also suggests strength training, which helps with anger management, and a home gym, which saves time. He wishes he had gone easier with cardio. He now favors more movement and avoids sitting for long periods, and he admits he was wrong to discount low-intensity movement. He cut back on sugar, starch, and ultra-processed food and eats a large salad every day.
+
+Gordo believes that stress comes from conflict between perceived reality and our beliefs. He held beliefs that he needed to look a certain way, that he needed to train a certain amount, and that winning or money would make him happy. He now considers those beliefs wrong. Awareness comes first, followed by creating a game in which you feel you are winning.
 
 Part of the [[sources|source index]].

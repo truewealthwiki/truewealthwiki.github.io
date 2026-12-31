@@ -6,18 +6,14 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-10-08.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published October 8, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/my-personal-plan-2025)
 
-## Key points
+## Summary
 
-- Constraints slow him down and help avoid error; force priorities.
-- Likes: write, train, do things together. Dislikes: drive, admin, take care of people with capacity to take care of themselves.
-- Strategic goal: consistent simplification. Will this choice make my life more simple?
-- Driving near zero; subcontracted. Childcare budget when kids little was large share; creating space for spouse to exercise is money well spent.
-- Little kids: spend on little bits of weekly relief.
-- Long-term connection from working inside a great business; simplification shouldn't close opportunities for connection.
-- How to be: more fun, less mean, more relaxed. Choose and train emotions. Change slowly. Connection and commitment are separate.
+Constraints slow Gordo down, help him avoid errors, and force him to set priorities. He likes to write, train, and do things with other people. He dislikes driving, administration, and taking care of people who are capable of taking care of themselves. His strategic goal is consistent simplification, and he tests choices by asking whether they will make his life simpler.
+
+He reduced his driving to nearly zero by handing off some of it. When his children were little, paying for childcare that gave his wife time to exercise was money well spent. Small amounts of weekly relief were especially useful with little children. He notes that simplification shouldn't close off opportunities for connection, such as working inside a great business. For the year ahead, he wanted to be more fun, less mean, and more relaxed. He believes people can choose and train their emotions, and he advises changing slowly. Connection and commitment are separate things.
 
 Part of the [[sources|source index]].

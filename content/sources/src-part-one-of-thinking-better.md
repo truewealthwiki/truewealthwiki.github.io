@@ -6,16 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-07-09.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published July 9, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/part-one-of-thinking-better)
 
-## Key points
+## Summary
 
-- Book on ways we fool ourselves. Better thinking: fewer errors, less damage, able to see errors. "Be less stupid." "Admit Small Errors, Frequently."
-- Surprise non-threatening. "Surprise = Misunderstanding of Reality." Write down surprises; "Repeated surprises indicate blindspots." Infidelities, frauds, embezzlements. Doesn't spend time on macro forecasting. Largest blindspot: role of metabolic fitness on healthy aging, delaying dementia, heart disease, stroke.
-- Team of rivals: brains hardwired to ignore dissent; always good reason. Delay: brain swings to confirmation; keep decision window open. Resists hypotheticals; writes options privately, limits public pronouncements.
-- Gratitude for critics who aren't asses: treasures. Notice pain and resistance; signal valuable info. Conditions where advice correct? downside? Take pride in being able to change; change slowly; bias change towards removal.
-- Warning signs: feels risk before seeing: nervousness, raising voice, anger. Defense mechanisms: inability to hear.
+This series is about the ways people fool themselves. Thinking better means making fewer errors, causing less damage, and being able to see your errors. Gordo borrows the phrase "Be less stupid" and adds "Admit Small Errors, Frequently."
+
+He tries to treat surprise as nonthreatening. "Surprise = Misunderstanding of Reality." He writes down surprises, because "Repeated surprises indicate blindspots." He doesn't spend time on macroeconomic forecasting. He names the importance of metabolic fitness for healthy aging as one of his own largest blind spots.
+
+People tend to ignore dissent, so Gordo keeps a team of people with different views and keeps the decision window open. He writes options down privately and limits public statements. He values critics who are reasonable. Pain and resistance can signal useful information, so he asks under what conditions the advice would be correct and what the downside is. He takes pride in being able to change, changes slowly, and prefers changes that remove things. Emotional warning signs, such as nervousness, raising his voice, or anger, often appear before he sees the risk itself.
 
 Part of the [[sources|source index]].

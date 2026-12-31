@@ -6,15 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-07-11.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published July 11, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/zero-to-five)
 
-## Key points
+## Summary
 
-- Falling rates drive increased multiples; with ultra-low debt rates asset prices inflate. 2022 melt up.
-- London 1990 savings account; generation without safe boring interest. 5% on cash. Calculation: list low-, non-, negative-yielding assets (real estate, recreational assets, gold, commodities, crypto), add cost of ownership, time and emotion, multiply by 5% forgone income. Some liquidate, keep freedom.
-- Home implied yield 2%; cost to rent less than half cost to own. Neighbor empty-nester selling.
-- Vacation real estate: entry cost, carrying cost, low utilization; Owners compare net cash yield to net realizable value; buyers calculate true cost per night including opportunity cost. Hurdle rate not zero anymore.
+Falling interest rates drive up asset multiples, and ultra-low borrowing costs inflate asset prices. Gordo connects this to the rise in asset prices that continued into 2022. He remembers opening a savings account in London in 1990, and later a generation grew up without safe, ordinary interest on savings. With cash once again paying about 5%, the return an investor should require is no longer zero.
+
+He suggests listing assets with low, zero, or negative yields, such as real estate, recreational assets, gold, commodities, and cryptocurrency. Then add the cost of ownership and the time and emotion they require, and compare the result with the income given up by not holding cash. Some owners may decide to sell and keep their freedom.
+
+As an example, he estimates an implied yield on a home and notes that renting could cost less than half as much as owning. Vacation real estate has entry costs, carrying costs, and low use, which can make each night very expensive once the opportunity cost of the capital is included. Owners can compare net cash yield with the property's net realizable value, and buyers should calculate the true cost per night, including opportunity cost.
 
 Part of the [[sources|source index]].

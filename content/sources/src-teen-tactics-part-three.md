@@ -6,20 +6,14 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-12-18.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published December 18, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/teen-tactics-part-three)
 
-## Key points
+## Summary
 
-- Munger: show me the incentive. You can do difficult things.
-- Reality is malleable; link between effort, progress and meaning; failure sucks less than expected.
-- Support their biggest vision of themselves. Most valuable incentives: time and attention.
-- Nothing about external validation, college major, money, status, career. Young people rich in time.
-- Teen sets own ground rules, writes by hand. Eliminated 95% of conflict. Sports crowd out bad decisions. Train for health with option to add on.
-- Archetypes: Who do you want to be?
-- Easy kids don't break records.
-- Urge to micromanage = over-stressed or not directing own life.
-- Keep small agreements with themselves; foundational for integrity. Single line rules.
+Drawing on Charlie Munger's observation about incentives, Gordo wants young people to learn that they can do difficult things. Reality is malleable, effort and progress create meaning, and failure hurts less than expected. Support young people's biggest vision of themselves. The most valuable incentives are time and attention, rather than external validation, college choices, money, status, or career. Young people are rich in time.
+
+In his family, a teenager set their own ground rules and wrote them by hand, which removed 95% of the conflict. Sports crowd out poor decisions, and he suggests training for health with the option to add more later. Asking who you want to be helps young people find role models. Gordo and his wife used to joke that easy kids don't break records. An urge to micromanage can mean that a parent is overstressed or isn't directing their own life. Keeping small agreements with yourself is foundational to integrity, and simple one-line rules help.
 
 Part of the [[sources|source index]].

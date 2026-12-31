@@ -6,15 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-11-07.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published November 7, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/before-you-cash-in)
 
-## Key points
+## Summary
 
-- Homeowners considering locking in gains or downsizing debt-free. Homework first.
-- Cost to go variable: with low-cost mortgage might not save much. Test: move out, rent it, downsize into rental; factor time, emotion, expense of landlord.
-- Debt-free: compare costs; agent's fees, capital gains taxes, moving, refurbishment, hassle; risk no improvement. "Moving requires energy. Might that energy generate a better return if applied somewhere other than tweaking your living situation?" Fixed expense becomes variable. Each strategy change gives error opportunity. Long-term fixed-rate mortgage effective inflation hedge.
-- Deferred taxes are interest-free loan from government. Deferred taxes and fees line item. Questions before sale: repay interest-free loan? alternative much better? hassle worth it? will life get better? Mostly decides to wait; postponing. Delay gives compounding time. "As much as possible, never interrupt compounding."
+For homeowners thinking about locking in gains or downsizing to become debt-free, Gordo recommends doing the homework first. If you have a low-cost mortgage, moving may not save much. One test is to move out, rent the house, and downsize into a rental, accounting for the time, emotion, and expense of being a landlord.
+
+To become debt-free, compare all costs, including agent's fees, capital gains taxes, moving, refurbishment, and hassle, and consider the risk that life won't improve. "Moving requires energy. Might that energy generate a better return if applied somewhere other than tweaking your living situation?" Every change in strategy creates an opportunity for error. A long-term fixed-rate mortgage can be an effective hedge against inflation.
+
+Deferred taxes are like an interest-free loan from the government. Before selling, ask whether you want to repay that loan, whether the alternative is much better, whether the hassle is worth it, and whether life will get better. Gordo mostly decides to wait, which gives compounding time to work. "As much as possible, never interrupt compounding."
 
 Part of the [[sources|source index]].

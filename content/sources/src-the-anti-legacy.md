@@ -6,17 +6,18 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-03-14.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published March 14, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/the-anti-legacy)
 
-## Key points
+## Summary
 
-- "My most valuable legacy is what I didn't pass along. Choosing to break the chain."
-- Young adults' values hidden; shaped by others. Early setback causes pause, think deeply. For him, failure of first marriage: "excelling at the wrong life." Easier to see what we aren't than what we are. Write glimpses down, create own story.
-- Forging identity separate from parents is first step to adulthood. Framework we inherit is true legacy of parents and grandparents; thoughts are a continuation.
-- Start with removal: cleaned up life by removing everything that wasn't him; left a city, paused a job. Gradually figured out how he wanted to live; found someone with complementary values.
-- Marriage: legacies of two sets of parents etc. "Marriage is the opportunity to create a new script." Agreed what they didn't want: secrecy, yelling, bickering, potlatching/binging. Values not about right or wrong; how we want to live. Each generation decides own values. Under stress ancestors' traits resurface. "I choose to live the life I wish for my children."
-- Every birth opportunity to create new script for entire family system. Habit of positive change builds successful marriage; serving the marriage serves children. "My legacy is the life my children watch me lead. It is never too late to change."
+"My most valuable legacy is what I didn't pass along. Choosing to break the chain," Gordo writes. Young adults often don't see their own values, which are shaped by others, and an early setback can make them pause and think deeply. For Gordo, that setback was the end of his first marriage, when he realized he had been "excelling at the wrong life." It is easier to see what we aren't than what we are, so he suggests writing down glimpses and creating your own story.
+
+Forging an identity separate from your parents is a first step toward adulthood. The framework we inherit is the true legacy of our parents and grandparents. Gordo started by removing things that weren't him: he left a city and paused his work. Gradually he figured out how he wanted to live and found someone with complementary values.
+
+"Marriage is the opportunity to create a new script." Gordo and his wife agreed on what they didn't want, including secrecy, yelling, bickering, and binging. Values aren't about right or wrong; they are about how we want to live, and each generation decides its own. Under stress, traits from earlier generations resurface. "I choose to live the life I wish for my children."
+
+Every birth is an opportunity to create a new script for the entire family. A habit of positive change builds a successful marriage, and serving the marriage serves the children. "My legacy is the life my children watch me lead," and he adds that it is never too late to change.
 
 Part of the [[sources|source index]].

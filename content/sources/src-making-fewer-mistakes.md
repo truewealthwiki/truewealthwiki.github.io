@@ -6,16 +6,14 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-02-20.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published February 20, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/making-fewer-mistakes)
 
-## Key points
+## Summary
 
-- Can you talk about mistakes? Homes with secrecy. Sport breaks habits of secrecy and mistake avoidance.
-- Make mistakes visible; data shows. Hazard of rich, successful, famous: lose access to feedback; told what want to hear.
-- Team of watchers: spouse you can accept feedback from; firm culture; young kids show what we project. Painful feedback arises inside us.
-- Wooden quote. Most valuable relationships motivate us to lift ourselves and correct errors without resentment. "We all do better when we know someone is watching."
-- Towards an open life: extend across all lives; if anxiety, work toward talking about or publishing story. Start by talking about mistakes.
+Gordo asks whether people can talk about their mistakes, since some homes keep them secret. Sport helped him break habits of secrecy and of avoiding mistakes. He makes mistakes visible, and data helps reveal them. One danger of being rich, successful, or famous is losing access to feedback, because people tell you what you want to hear.
+
+He relies on a team of people who watch him: a spouse whose feedback he can accept, a firm culture, and young children who reflect what adults project. The most valuable relationships motivate us to improve and correct errors without resentment. "We all do better when we know someone is watching." He works toward an open life, and if something causes anxiety, he tries to talk about it. Starting with talking about mistakes is a good first step.
 
 Part of the [[sources|source index]].

@@ -6,16 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-09-19.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published September 19, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/letting-time-make-the-decision)
 
-## Key points
+## Summary
 
-- 2000-2008 built capital reserve for family vacation property; bought Tucson condos at under 50% of replacement cost; wife said town not a fit; exited at small profit.
-- Investing family money differs from investing others' money. Lessons: if it won't make a difference then wait; if unsure then wait; every new decision introduces possibility for error. Most investors waste energy on noise.
-- Role: model spending, execute one good idea a year, one great idea a decade. Boring portfolio, little churn. "Less action means I am paid in time, which is more valuable than money." Time not spent goes into building human capital, educating peers and younger generation.
-- Vacation properties never stack up; always unsure, always waits. 2023 downtown house at discount vs replacement cost; implied discount covers family's cost of living for ~4 years. Patient, kept looking, acted decisively.
-- Life insurance property flooded; Delayed redevelopment twice; maintenance eating rental income. "Time made the decision for me."
+From 2000 to 2008, Gordo built up capital for a family vacation property. He bought condominiums in Tucson for less than half their replacement cost, but his wife felt the town wasn't a good fit, and they sold at a small profit. Investing family money is different from investing other people's money. His lessons are to wait if a decision won't make a difference, to wait if you are unsure, and to remember that every new decision introduces the possibility of error. Most investors waste energy on noise.
+
+His role is to model spending and to carry out one good idea a year and one great idea a decade. He keeps a boring portfolio with little turnover. "Less action means I am paid in time, which is more valuable than money." He uses that time to build human capital and to educate peers and younger people.
+
+Vacation properties never made sense to him, so when he was unsure, he waited. In 2023 he found a downtown house at a discount to its replacement cost; he had kept looking patiently and then acted decisively. The property he held as insurance was flooded, which caused damage and lost rent. Redevelopment was delayed twice, and maintenance ate into the rental income. In the end, time made the decision for him.
 
 Part of the [[sources|source index]].

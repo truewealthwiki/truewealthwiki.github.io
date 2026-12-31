@@ -6,15 +6,12 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2026-08-13.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published August 13, 2026.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/becoming-a-golden-oldie)
 
-## Key points
+## Summary
 
-- Older mentors from different cultures. Make friends outside generation.
-- Golden oldies curious and interested in others; relentlessly positive; modest.
-- Speed doesn't imply success. Victories didn't stick.
-- Each year consider where to be in 5 to 10 years. Who do you want to become?
+Gordo learns from older mentors from different cultures and recommends making friends outside your generation. The older people he admires are curious and interested in others, relentlessly positive, and modest. Speed doesn't imply success, and the feeling of his victories didn't last. Each year he considers where he wants to be in five to 10 years and asks who he wants to become.
 
 Part of the [[sources|source index]].

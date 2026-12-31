@@ -6,14 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-03-07.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published March 7, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/ill-be-happy-when)
 
-## Key points
+## Summary
 
-- Friend went out on top. Lesson from leaving well-paid career: "If you're not happy with your current success then you're unlikely to be satisfied with more... Be sure to write down your reasons for leaving."
-- List of "I'll be happy when" goals (school, partner, weight, races, savings, love, house, car). "Make it real, write it down." When you achieve a goal: pay attention, did it work?
-- After 30 years of ticking off goals: achieving goals fails to provide lasting satisfaction; chronic dissatisfaction; dissatisfaction helps strive, striving continues dissatisfaction. Wife and kids deeply happy. Unhappy things temporary; what makes them linger is carting them around. Formula: run in morning, write, ride in afternoon; between, do what needs doing, ideally helping others.
+After a friend ended a career while on top, Gordo recalled a lesson from leaving his own well-paid career: "If you're not happy with your current success then you're unlikely to be satisfied with more." He also advises, "Be sure to write down your reasons for leaving."
+
+He lists goals he once thought would make him happy, involving school, a partner, weight, races, savings, love, a house, and a car. He advises, "Make it real, write it down," and then pay attention to whether achieving the goal worked. After 30 years of ticking off goals, he found that achievement didn't bring lasting satisfaction. Dissatisfaction helped him strive, and striving continued the dissatisfaction.
+
+His wife and children, meanwhile, seemed deeply happy. Unhappy events are temporary; what makes them linger is carrying them around. His own routine is to run in the morning, write, and ride in the afternoon, and in between to do what needs doing, ideally by helping others.
 
 Part of the [[sources|source index]].

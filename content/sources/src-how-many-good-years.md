@@ -6,15 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-07-02.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published July 2, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/how-many-good-years)
 
-## Key points
+## Summary
 
-- Dad's 79th; five generations. Dad managed more good years than anybody; unpredictable.
-- Favorite kid in Boulder died in accident. Brains not designed to quantify accidental death risk, especially males 15-25, drugs or alcohol. Hiking With Ghosts, Angel Birthdays. Dad changed life at 70: health, vitality, geography, relationships. Future unknowable and malleable; up to us.
-- Principles: prepared is better than protected; exposure over time matters; certain games we never want to play. Examples: free solo climbing; speed, downhill and road racing; alcohol away from spouse with attractive people; elevated heart rate alongside attractive people. Fewer see risk in elevated heart rate. Anger, disgust, contempt best addressed early. "Ruin starts small."
-- Many lives: Dad new life with small changes at 70. Collects examples of successful change. Aging framed as enjoying time; enjoyment passive. Dad reached for better. Who do I want to be? Where take my life? How spend time? Where likely to take me? OK with that? Most important removal items: habits and choices that can lead to ruin.
+Reflecting on his father's 79th birthday and on five generations of his family, Gordo writes that how many good years a person gets is unpredictable. People aren't good at judging the risk of accidental death, especially for young men. His father changed his health, location, and relationships at 70. The future is unknowable but can be shaped.
+
+His principles are that being prepared is better than being protected, that exposure over time matters, and that there are certain games never to play. Examples include free solo climbing and situations where anger can build. Anger, disgust, and contempt are best addressed early. "Ruin starts small."
+
+He collects examples of successful change. Aging is often framed as enjoying time, which he sees as passive, while his father reached for something better. He asks who he wants to be, where he wants to take his life, how he wants to spend his time, where that is likely to take him, and whether he is okay with that. The most important things to remove are habits and choices that can lead to ruin.
 
 Part of the [[sources|source index]].

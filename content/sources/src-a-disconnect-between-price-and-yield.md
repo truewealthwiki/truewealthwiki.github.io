@@ -6,17 +6,18 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-10-24.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published October 24, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/a-disconnect-between-price-and-yield)
 
-## Key points
+## Summary
 
-- Rates shifted further; asset values holding up; early days, halfway through three years to change memories. Wrong about market strength and size of rate increases.
-- Private equity mentors: NEVER do a deal on basis of being able to refinance. Treat refinance as possible extra return. "What If They Are Wrong?"
-- "Prices move at the margin and the marginal buyer is highly influenced by the price of money." Misattribute rise to acumen.
-- monthly cost at 5%, 7.5%, 9%. Family can rent for half; with cash could create annuity or downsize, work part time, focus on marriage/kids. Disconnect between capital value and yield.
-- Empty nesters or young dream chasers: cash out compelling. Current prices assume return to easy money; wouldn't base family portfolio strategy on it. Cautious when capital prices and yields disagree.
-- Create financial life robust to any outcome. Deals for other people's money differ from own money. Young person: greatest asset TIME, then EARNING CAPACITY. Will fully support education that supports capacity to earn.
+Interest rates had risen further, but asset values were holding up. Gordo thought this was still early in a multiyear process of investors forgetting the era of cheap money, and he admits he was wrong about the strength of the market and the size of the rate increases.
+
+His private equity mentors taught him never to do a deal on the assumption that it could be refinanced. Treat refinancing as a possible extra return, and ask what happens if expectations are wrong. "Prices move at the margin and the marginal buyer is highly influenced by the price of money." People often attribute rising prices to their own skill.
+
+Using the sale of a neighbor's house as an example, he compares monthly costs at mortgage rates of 5%, 7.5%, and 9%. A family could rent for half the cost of owning, or, if it had cash, use it to create income, downsize, work part time, and focus on marriage and children. For empty nesters or young people chasing a dream, selling can be compelling. Current prices assumed a return to easy money, and Gordo wouldn't base a family's portfolio strategy on that assumption. He is cautious when capital prices and yields disagree.
+
+He aims to create a financial life that is robust to any outcome, and he separates deals made with other people's money from those made with his own. For a young person, the greatest assets are time and then earning capacity. He fully supports education that builds the capacity to earn.
 
 Part of the [[sources|source index]].

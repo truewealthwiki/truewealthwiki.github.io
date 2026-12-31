@@ -6,19 +6,14 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-07-31.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published July 31, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/do-the-thing)
 
-## Key points
+## Summary
 
-- About 1/3 of articles help discover your thing.
-- Achieved goals, letting go; redirect to marriage, family, writing. Biggest elite mistake: not letting go at world-class level; greed.
-- Declare victory, rejuvenate, another multiyear peak around 60.
-- Caring about others' opinions = sign not doing my thing. Losing our thing is an opportunity.
-- Artist's Way mentioned as resource.
-- Physical outlet: start with 12 hours weekly movement.
-- Body, mind, spirit = physical, creative, connection.
-- Peak experience available now.
+Gordo estimates that about a third of his articles help readers discover their thing. After achieving goals, he lets go and redirects toward marriage, family, and writing. His biggest mistake as an elite athlete was greed, failing to let go while at a world-class level. He declared victory and rested, with the possibility of another multiyear peak around 60.
+
+Caring too much about other people's opinions is a sign that you aren't doing your thing, and losing your thing is an opportunity. He mentions *The Artist's Way* as a resource. For a physical outlet, he suggests starting with 12 hours of movement a week. He thinks of body, mind, and spirit as physical activity, creativity, and connection, and says peak experiences are available now.
 
 Part of the [[sources|source index]].

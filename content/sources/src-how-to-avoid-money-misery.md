@@ -6,17 +6,20 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-01-10.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published January 10, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/how-to-avoid-money-misery)
 
-## Key points
+## Summary
 
-- Young family, obsessed with budget, obligation building; obligation seed for resentment. Can't opt out of parenthood; money becomes scapegoat; tempted to blame partner. Helped: ditch situations that trigger envy; young family stressful and temporary; partner essential part of solution.
-- True needs with little kids: sleep, exercise, time alone; serenity, connection, health. Blank Sheet Living: where would I like to be in five years and what's it going to take. Time and spending inventory: needs, time, spending aligned?
-- More money not the answer; habits that lead to conflict follow up and down socioeconomic ladder. De-escalation and redirection favorite parenting skills.
-- Saved 50 cents of every dollar earned from 16 to 40. Mentors: small stuff wouldn't make difference; auditing expenses. Choices should survive an audit; being stickler makes everyone miserable.
-- 2009 unemployment crisis: cut personal budget by 80%, asked family to cut 50%. "Good enough was good enough."
-- Give-A-Hoot Threshold: yearly dollar amount; below it he won't give a hoot. ~2% of budget cuts 90% of external annoyances. Pause on big decisions; friction in ability to spend. Test: "Am I willing to spend this money on someone other than myself?" Financial values scale across generations.
+With a young family, Gordo became obsessed with the budget, and the resulting sense of obligation bred resentment. Parents can't opt out of parenthood, so money can become a scapegoat and they may be tempted to blame their partner. It helped him to leave situations that triggered envy, to remember that the stressful years with a young family are temporary, and to see his partner as an essential part of the solution.
+
+With little children, the true needs are sleep, exercise, and time alone, along with serenity, connection, and health. In his Blank Sheet Living exercise, you ask where you would like to be in five years and what it will take to get there. An inventory of time and spending then shows whether both line up with your needs.
+
+More money is not the answer, because habits that lead to conflict follow people up and down the socioeconomic ladder. De-escalation and redirection are his favorite parenting skills.
+
+Gordo saved 50 cents of every dollar he earned from age 16 to age 40. His mentors taught him that small expenses wouldn't make much difference, while larger expenses deserved an audit. Choices should survive an audit, but being a stickler makes everyone miserable. When he was unemployed in 2009, he cut his personal budget sharply and asked his family to cut too. "Good enough was good enough."
+
+His Give-A-Hoot Threshold is a yearly amount below which he won't worry about spending. A threshold of about 2% of the budget removes 90% of external annoyances. For big decisions, he pauses and adds friction to spending. One test is "Am I willing to spend this money on someone other than myself?" Financial values carry across generations.
 
 Part of the [[sources|source index]].

@@ -6,16 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-01-02.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published January 2, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/a-different-kind-of-discipline)
 
-## Key points
+## Summary
 
-- Trap: habit of constant correction. Children transforming into adults. Positive impact on adult relationships too.
-- Non-action: discipline to not-correct someone doing what we want. Easier letting go of need to be right; larger picture: being loved and surrounded by competent high performers. Toddler mantra "give time for compliance." Tuned into own feelings under constant minor correction.
-- Next level: "Let. Things. Go. Wrong." Came across idea couple years before first child.
-- If relentlessly corrected as child, motivation may be helping child avoid punishments you remember. Adult selves fix it. Remove every aspect causing fear of being found out; started before kids; factor in meeting wife.
-- Less action with others, more with myself: most the time letting things go wrong, they don't. "Pay attention to how often life works itself out without my intervention." Mantra: "I won't spend energy on things I don't control." Awareness: joy leaving person free to be themselves. Start small, low emotional stakes (sock drawer). "Take the desire to improve others and point it inwards."
+Constant correction is a trap, especially as children become adults. Changing this habit also improves relationships with other adults. Gordo practices the discipline of not correcting someone who is already doing what you want. It gets easier when you let go of the need to be right and look at the larger picture. With toddlers, his mantra was to give time for compliance.
+
+The next step is to let things go wrong, an idea he came across a couple of years before his first child was born. People who were relentlessly corrected as children may try to protect their own children from the punishments they remember. Gordo worked to remove anything that made him afraid of being found out, starting before he had children.
+
+He takes less action with others and more with himself. Most of the time when he lets things go wrong, they work out. "Pay attention to how often life works itself out without my intervention." His mantra is "I won't spend energy on things I don't control." He finds joy in leaving another person free to be themselves. He suggests starting small, with low emotional stakes, such as a sock drawer. "Take the desire to improve others and point it inwards."
 
 Part of the [[sources|source index]].

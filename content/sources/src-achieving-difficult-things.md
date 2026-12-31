@@ -6,15 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-12-05.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published December 5, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/achieving-difficult-things)
 
-## Key points
+## Summary
 
-- Goal sub-10 hour Ironman; ability to exercise all day broadens physical world. Coaching friends said aiming too low; Magic of Thinking Big. Nils: "What's the world record?" "Engagement Requires Difficulty." Need not be physical.
-- Problems: no "far side" of problems; more motivation than capacity. Deutsch: problems inevitable, problems soluble. Enough problems to progress, not so many break down. Interesting problems component of difficulty.
-- Source of get in shape: chubby kid who thought getting in shape would make him happy; not out of shape since 1994; past statute of limitations on childhood fears.
-- Painful event: big external success, one of fastest times, finished 2nd; multiyear campaign came up short. Trying to beat others, fun went out. Victories' satisfaction melted away. Combine into something scary and engaging: Excellence.
+One of Gordo's goals was to finish an Ironman in under 10 hours, and being able to exercise all day broadens his physical world. Coaching friends told him he was aiming too low, and Nils asked him what the world record was. Gordo believes that engagement requires difficulty, and the difficulty doesn't have to be physical.
+
+Problems don't have a far side where they all disappear, and people often have more motivation than capacity. Following David Deutsch, he sees problems as inevitable but soluble. Progress requires some problems, but not so many that we break down. Interesting problems are part of what makes difficulty worthwhile.
+
+As a child, Gordo thought getting in shape would make him happy, and he has stayed in shape since 1994. Later, a major external success left him disappointed: he finished second with one of his fastest times, at the end of a multiyear campaign. Trying to beat others took the fun out of it, and the satisfaction of victories faded. He now aims for excellence, combining goals that are challenging and engaging.
 
 Part of the [[sources|source index]].

@@ -6,17 +6,18 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-08-15.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published August 15, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/kids)
 
-## Key points
+## Summary
 
-- Framework: understand goal exactly; remove habits preventing it; invert; build team around kids; why have family; core values; direct attention; big things right; serve the family. Traits governing parenthood: Reliability and Consistency.
-- "Say What You Want To Have Happen." Goal: "I expect you'll move out equipped with the skills necessary to self-direct your life, in whatever way you see fit." Not there: standard of living, academic, athletic results, looks, food, popularity. There: move out, skills, self-direction, autonomy.
-- Move out: 18 years to prepare. Skills: "prepared is better than protected." From 8 to 18 gradual handing over of responsibility; willingness to let setbacks, pain, consequences teach. Self-direction: nudge by what I notice, what I do, where I spend time. Lollapalooza when kids demonstrate competency. Notice what you'd like to see more of. Avoid kids only having negative ways to get attention.
-- Autonomy: "Let Things Go Wrong" within avoiding death and permanent disability. Sometimes don't watch.
-- Kid skills: start with marriage. Kind, athletic, serene. Interact in best environment (outside in nature). Ability to remove: lets family see him remove coffee, alcohol, late nights, raising voice, acting on anger; sloth, gluttony. Stuck with myself; marriage is what he wants to endure. Harping brings grievances into adult relationship.
-- Moving out: overprotective parent: "What's your exit strategy?" Up-skill, state goals, let them make mistakes. Middle school: stove and oven, public transport and map reading, operating in the world, home alone, camping, house cleaning and laundry. High school adds adult issues.
+Gordo's framework for parenting is to understand the goal exactly, remove habits that prevent it, consider what would cause failure, build a team around the children, remember why you have a family, set core values, direct your attention, get the big things right, and serve the family. The traits he relies on most are reliability and consistency.
+
+He advises parents to say what they want to happen. His goal for his children is "I expect you'll move out equipped with the skills necessary to self-direct your life, in whatever way you see fit." Standard of living, academic or athletic results, looks, food, and popularity are not part of that goal. Moving out, skills, self-direction, and autonomy are.
+
+Parents have about 18 years to prepare children to move out. "Prepared is better than protected," so from ages 8 to 18 he gradually handed over responsibility and let setbacks and natural consequences teach. He nudges children through what he notices, what he does, and where he spends his time. He notices what he would like to see more of, so that children don't have only negative ways of getting attention. For autonomy, he lets things go wrong, as long as there is no risk of death or permanent disability.
+
+Skills start with the parents' own lives. Gordo tries to be kind, athletic, and serene, and to interact with his children outdoors in nature. His family has seen him remove habits such as late nights, raising his voice, and acting on anger. Nagging can carry grievances into the adult relationship. He asks overprotective parents what their exit strategy is. In middle school, his children learned to use the stove and oven, read maps and use public transport, stay home alone, camp, clean, and do laundry. High school adds more adult responsibilities.
 
 Part of the [[sources|source index]].

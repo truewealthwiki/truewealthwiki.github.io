@@ -6,16 +6,18 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-07-23.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published July 23, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/dont-be-afraid)
 
-## Key points
+## Summary
 
-- Two years since Rich Roll conversation; achieved get in shape goals quicker; compounding: nothing for long while, then gains. Two years to get everything back: best parts of decade near top of endurance sport.
-- Caught between what we think we ought to do and what we want to do. Big choices touch perceived identities (young, CEO, partner, elite athlete). Conflict between what we should do and who we think we are. Sudden changes: widow, orphan, parent. Inertia; resistance to change creates conflicts between identities and family needs.
-- Peers fear change and loss: who will I be if not best athlete? With Rich, discovered many core beliefs false; stepped away from external validation and nothing; life and body didn't fall apart. Not easier, but not compounding difficulties by holding past identity no longer feasible.
-- Time away gave appreciation for lifestyle associated with past identity. "Lifestyle is different than performance. It's also easier to create." Winning came from enjoyment, work, talent, compound gains. Thoughts temporary; capable of managing; can recreate lifestyle.
-- Europe training camp; capable of champion training; paces slower; wasn't about speed. Stepping away valuable to kids, spouses, future selves. Initial attraction: time and opportunity to live outdoor life with friends. Grateful for limitations and constraints. Enjoyment of doing what's required vs enjoyment of external validation.
+Two years after a conversation with Rich Roll, Gordo had reached his fitness goals more quickly than expected. Progress followed a compounding pattern, with little visible change for a long time and then gains.
+
+People are often caught between what they think they ought to do and what they want to do. Big choices touch identities such as being young, a chief executive officer, a partner, or an elite athlete. Sudden changes, like becoming a parent, collide with these identities, and resistance to change creates conflict between identity and family needs.
+
+Peers fear losing the identity of being a top athlete. Gordo discovered that many of his core beliefs were false. When he stepped away from external validation, his life and body didn't fall apart. It wasn't necessarily easier, but he stopped compounding his difficulties by holding onto an identity that no longer fit.
+
+Time away helped him appreciate the lifestyle that came with his past identity. "Lifestyle is different than performance. It's also easier to create." Winning came from enjoyment, work, talent, and compounding gains. At a training camp in Europe he was slower than before, but speed wasn't the point. What first attracted him to the sport was the time and opportunity to live an outdoor life with friends. He is grateful for constraints, and he distinguishes enjoying what needs to be done from enjoying external validation.
 
 Part of the [[sources|source index]].

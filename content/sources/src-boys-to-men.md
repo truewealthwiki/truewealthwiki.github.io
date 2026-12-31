@@ -6,18 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-11-19.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published November 19, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/boys-to-men)
 
-## Key points
+## Summary
 
-- Family life built around kids' athletic pursuits; sports crowd out poor choices.
-- Since 2010, working to create lifelong partnerships with kids; shared fun is the motivation.
-- Early teens tough for late developers. Finding the win: community, hope, realistic challenges, areas where he feels successful. Parent models outcome and manages environment.
-- Didn't start racing until 12 (Norwegian approach). Lower competitive drive: reassure done enough, lower stakes, rest days, anxiety techniques.
-- Kid fast vs adult fast.
-- SwimRun together. Put aspirations aside to develop him, keep safe, have fun. Model behavior; thinking clearly under duress.
-- Travel teaches moving through the world by osmosis. Questions become vehicle for deciding how to be.
+Gordo's family life was built around his children's sports, which crowded out poorer choices. Since 2010 he has worked to build lifelong partnerships with his children, motivated by shared fun.
+
+Early adolescence can be tough for late developers. Finding a win involves community, hope, realistic challenges, and areas where the young person feels successful. The parent models the outcome and manages the environment. His son didn't start racing until 12, following a Norwegian approach. For children with a lower competitive drive, reassure them that they have done enough, lower the stakes, and include rest days and techniques for handling anxiety.
+
+When they did SwimRun events together, Gordo set aside his own aspirations to help his son develop, keep him safe, and have fun. He models good behavior and clear thinking under pressure. Travel teaches young people how to move through the world, and their questions become a way to decide how to be.
 
 Part of the [[sources|source index]].

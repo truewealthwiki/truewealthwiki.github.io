@@ -6,16 +6,20 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-06-13.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published June 13, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/cultivating-winners-mindset)
 
-## Key points
+## Summary
 
-- Winner's Mindset: a daily win, gratitude, persistence.
-- Daily win: define game to get early win daily (wake up, coffee, water, fruit salad, clean kitchen). Big things start with little things. Noticing action, reinforcing action, mental pat on the back. What's important now? Screens down. Build habit of action. Each evening write wins of the day and most important thing tomorrow morning: "making a small promise to yourself." Builds self confidence, serenity, life satisfaction. "Play games where you win by doing."
-- Gratitude: capacity to see good fortune? If no, change environment; expose yourself to people without ability to choose. Major changes every decade preceded by a year or more feeling in wrong "place" (mindset). Direct attention to positive things; positive momentum through setbacks.
-- Persist wisely: action + gratitude = persistence. When one disappears, consider if pushing too hard.
-- You've already won: someone on team to keep from going too far: excessive focus on others/external results, damaging health, losing intimate relationships, compromising future, downward spirals. Bright side: action-oriented, does what they say, grateful, persists. Integrated personality is the prize, whether or not goal achieved.
+Gordo defines a winner's mindset as a daily win, gratitude, and persistence.
+
+**Daily win:** Define a small game that gives you an early win each day, such as waking up, having coffee, drinking water, eating fruit, and cleaning the kitchen. Notice the action and reinforce it. Ask what is important now and put screens down. Each evening, write down the day's wins and the most important thing for the next morning, which he calls "making a small promise to yourself." This builds self-confidence, serenity, and life satisfaction. "Play games where you win by doing."
+
+**Gratitude:** If you struggle to see your good fortune, change your environment, for example by spending time with people who have fewer choices. Major changes in Gordo's life were preceded by a year or more of feeling out of place. Directing attention to positive things keeps momentum going through setbacks.
+
+**Persist wisely:** Action plus gratitude produces persistence. When one disappears, consider whether you are pushing too hard.
+
+**You've already won:** It helps to have someone on your team who keeps you from going too far, such as focusing too much on others or on external results, damaging your health, losing close relationships, or compromising the future. The prize is an integrated personality, whether or not you reach the goal.
 
 Part of the [[sources|source index]].

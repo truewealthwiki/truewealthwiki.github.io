@@ -6,17 +6,20 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-03-05.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published March 5, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/family-portfolio-considerations)
 
-## Key points
+## Summary
 
-- Family is a 20-year time horizon; when we get time back we are different and older. Don't need to figure things out; keep options open.
-- No secondary assets: best decisions not buying, simplifying. Avoid assets that increase family fixed costs. Apply minimum capital to meet need; do not capitalize luxury spending; invested capital must generate financial return for future self. Don't buy asset that increases Family Core Cost of Living; if violate, pay cash, keep luxury spending variable. Reduce risk of ruin. Time best spent improving career or business. Negative-cashflow assets require time and emotion. Thought of buying more attractive than reality of owning.
-- 20 years can accomplish: debt-free place to live; long-term appreciation in college accounts; deep connection via shared experience in marriage. Downsized to house two-minute walk to elementary school; paid in time. Invested heavily in college accounts during Crazy Years. Financial legacy: debt-free education, which his family gave him.
-- Kids grow up; feels endless, isn't. Prepare for knowable future: who do I want to be, what type of person do I want to be with, in 10, 15, 20 years. About people, not portfolios. Most important person yourself; traits health, strength, vitality. "Start By Saving Yourself." Old dad at 40; 30s saving himself after divorce: figuring out how to live, environment, replacing poor habits, life partner, life together.
-- Doctor friend: "Not Everybody Wants To Get Better"; true desires hidden. Pay attention to who I respect, when surprised, laugh out loud, jealousy and envy. Envy wonderful signaling; Rich Roll podcast.
-- Master of deferred gratification; at some point future arrives. Turned 30 in 1998. Valuable: house surrounded by love; time to self-direct; health, strength, vitality. Wealth helpful but "don't confuse something that's useful (to achieve goals) with the goal." Love, Time, Health. Got right: tactical childcare to support love, time, health; following rules. Forgive everyone for difficulties of raising family.
+Family life spans a 20-year horizon, and by the time parents get time back, they are different and older. You don't need to figure everything out in advance; keep options open. Some of Gordo's best decisions were not buying things and simplifying. He avoids assets that increase a family's fixed costs, applies the minimum capital needed, and doesn't turn luxury spending into capital investments. Invested capital should generate a financial return for his future self. If he does buy a luxury asset, he pays cash and keeps the associated spending variable. Negative cash flow assets take time and emotion, and buying something is often more attractive than owning it.
+
+Over 20 years, a family can acquire a debt-free place to live, build long-term growth in college accounts, and develop a deep connection in a marriage through shared experiences. Gordo's family downsized to a house a two-minute walk from the elementary school, which paid them back in time. They invested heavily in college accounts during the early years. The financial legacy he wants to leave is a debt-free education, which his own family gave him.
+
+Children grow up, and the time feels endless but isn't. He prepares for the knowable future by asking who he wants to be and whom he wants to be with in 10, 15, or 20 years. The answer is about people, not portfolios. The most important person is himself, especially his health, strength, and vitality: "Start By Saving Yourself." In his 30s he worked out how he wanted to live, chose his environment, replaced poor habits, and built a life with his partner.
+
+A doctor friend told him that not everybody wants to get better. True desires can be hidden, so he pays attention to whom he respects and to moments of surprise, laughter, jealousy, and envy.
+
+Gordo was good at deferring gratification, but eventually the future arrives. What he values now is a house surrounded by love, time to direct his own life, and health, strength, and vitality. Wealth is helpful, but he warns against confusing something useful for achieving goals with the goal itself. Love, time, and health are the goals. He credits targeted childcare and following his own rules, and he encourages families to forgive one another for the difficulties of raising children.
 
 Part of the [[sources|source index]].

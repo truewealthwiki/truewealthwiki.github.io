@@ -6,17 +6,18 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-09-03.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published September 3, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/building-a-side-gig-part-three)
 
-## Key points
+## Summary
 
-- Demonstrate competency, talk helpfully, solve problem; work on ourselves. "Advice is a luxury good."
-- First 1000 days: influencers suggest course, book, low-price offer. Before that demonstrated competency, helped thousands. Offering secondary to habits: be the brand, help others, continuous learning.
-- Brand is "the life I want to lead." At 31 went directly to life wanted. Act so clients proud to be associated.
-- Julie Dibens: "SAVE EVERYTHING." Helping others builds library, demonstrates competency, saves future time. Each repeat, create an article; valuable database.
-- Continuous learning: knowledge flawed and incomplete. Tempted to reject important skills. Hellemans: "Try something new every year." Don't have to change mind; start by trying. Tinkering keeps mind engaged.
-- Playbook: benefits of process secondary to gig: tighten say-do gap, help others, learn, teach, archive. Always speaking to current team and ideal relationship. Post a day, replies, video a week, article a week, DMs open. Easiest time to say no is before yes; exit mistakes quickly. Money value of time; fair compensation. Let serendipity; say yes to some random things.
+Gordo's advice for a side business is to demonstrate competency, talk helpfully, solve problems, and work on yourself. "Advice is a luxury good." Online advice often suggests starting with a course, a book, or a low-priced offer. Before creating such offers, Gordo had demonstrated his competency and helped thousands of people. The offer itself comes after the habits of being the brand, helping others, and continuing to learn.
+
+His brand is the life he wants to lead. At 31 he went directly to the life he wanted, and he acts so that clients are proud to be associated with him. Following Julie Dibens, he saves everything. Helping others builds a library, demonstrates competency, and saves future time; when he answers the same question repeatedly, he turns it into an article.
+
+Continuous learning matters because knowledge is always flawed and incomplete. People are tempted to reject important skills they don't yet have. John Hellemans advised him, "Try something new every year." You don't have to change your mind immediately; start by trying.
+
+The benefits of this process go beyond the side gig: it narrows the gap between words and actions, helps others, teaches, and builds an archive. Gordo posts regularly and answers replies. The easiest time to say no is before saying yes, and mistakes are best exited quickly. He values his time and expects fair compensation, while still saying yes to some unexpected opportunities.
 
 Part of the [[sources|source index]].

@@ -6,19 +6,14 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2024-10-22.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published October 22, 2024.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/subcontracting)
 
-## Key points
+## Summary
 
-- Full-time PA was not a good deal; not enough work.
-- Two columns: absolutely have to be involved / do not. Think from client's point of view.
-- Admin: billing, collections, waivers, insurance, banking. Document the system for the next person.
-- Repeating tasks -> templates. Workout library. Systematize memory.
-- People value connection and expertise, not admin capacity.
-- Less draining non-client work, more highly valued work.
-- Know your true earnings per hour to justify paying for help.
-- Hates being busy; under scheduled improves thinking. One good idea per decade.
+Gordo found that a full-time personal assistant wasn't a good deal because there wasn't enough work. He divides tasks into those he absolutely has to be involved in and those he doesn't, thinking from the client's point of view.
+
+Administration includes billing, collections, waivers, insurance, and banking. He documents systems for the next person and turns repeating tasks into templates, such as a library of workouts. People value connection and expertise, not administrative capacity. Reducing draining work leaves more time for highly valued work. Knowing your true earnings per hour helps justify paying for help. He dislikes being busy, finds that being underscheduled improves his thinking, and says one good idea per decade can be enough.
 
 Part of the [[sources|source index]].

@@ -6,15 +6,12 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-05-13.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published May 13, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/part-six-of-thinking-better)
 
-## Key points
+## Summary
 
-- Not seeking to be informed; daily info nearly all noise.
-- Certain only when discovered an error.
-- Funnel: tiny number of reliable news outlets; smaller number for other side; direct follows of practitioners; book recommenders; active unfollowing.
-- Opt out of drama, anger, cluelessness.
+Gordo isn't trying to be constantly informed, because nearly all daily information is noise. He feels certain only when he has discovered an error. His information funnel consists of a tiny number of reliable news outlets, a smaller number presenting the other side, direct follows of practitioners, people who recommend books, and active unfollowing. He opts out of drama, anger, and uninformed commentary.
 
 Part of the [[sources|source index]].

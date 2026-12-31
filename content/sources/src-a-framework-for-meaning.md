@@ -6,14 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-05-30.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published May 30, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/a-framework-for-meaning)
 
-## Key points
+## Summary
 
-- Most rewarding periods challenging, not easy. Simplification, clarity, action. From Twitter threads. If unsure of narrative, notice what you say about yourself, your life, others. Words reveal narrative. We can shape narrative and redirect lives.
-- Exceptional life requires empty space; stillness lets us think: what are my beliefs, where from, do they serve? Story I am creating. Social media distraction; overstimulation. Not busy and too busy both lead to dissatisfaction. Read, contemplate, think clearly: luxury goods needing empty space.
-- Ambitious Journey: adults often passing time, engaging drama. Characteristics: long time horizon, daily actions, setbacks to overcome, guides and mentors. Answer to "what journey?" probably with you since childhood. Where answers found: laugh out loud, lose track of time, more energy, serene afterwards, repeating quiet thoughts, envious thoughts. Don't need perfect task or to complete it; need to be engaged. We're all passing time.
+Gordo finds that his most rewarding periods were challenging rather than easy. This post, adapted from his threads on Twitter, covers simplifying, finding clarity, and taking action. If you are unsure what your story is, notice what you say about yourself, your life, and others. Words reveal the narrative, and by shaping the narrative we can redirect our lives.
+
+An exceptional life requires empty space. Stillness lets us ask what our beliefs are, where they came from, and whether they serve us. Social media is a distraction, and overstimulation makes this harder. Both being not busy and being too busy can lead to dissatisfaction. Reading, contemplating, and thinking clearly require empty space.
+
+**The Ambitious Journey:** Adults often pass time or get involved in drama. An Ambitious Journey has a long time horizon, daily actions, setbacks to overcome, and guides and mentors. The right journey is probably something that has been with you since childhood. Clues appear when you laugh out loud, lose track of time, gain energy, feel serene afterward, or notice repeating quiet thoughts or envy. You don't need the perfect task or need to complete it; you need to be engaged.
 
 Part of the [[sources|source index]].

@@ -6,18 +6,20 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-03-21.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published March 21, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/core-capital-part-three)
 
-## Key points
+## Summary
 
-- "Live where you don't need to leave." Three transitions: household expansion, household contraction, time horizon contraction. First half of life self-discovery; second half considering what's best for family.
-- Adopt mindset of future self; study older peers, learn from regrets; friends older and younger. "If I continue down this path then where am I likely to end up?" At first child's birth, clear idea where he didn't want to end up: divorced again. Avoiding poor choices led to good choices. Munger: "be less stupid."
-- Expanding households: "Living with toddlers will be the most stressful period of your marriage." #1 task: get through with health and marriage intact. Took a decade not a couple years. Grateful worked hard early; learned to spend wisely. Strategy: pause capital accumulation, reduce stress in marriage, create time to have fun together and exercise. Tactics: downsize home, weekly bits of space rather than large trips, create work engaging favorite activities (coaching), reduce choices that took them apart. Spent on childcare (time for each other) and preschool. Bought house half a block from public elementary school. Settled in Boulder during wife's first pregnancy.
-- Contracting: "If you are living somewhere you expect to leave then go." "Live Where You Don't Need To Leave." As you age, success includes having family nearby: "You'll want them close, but not too close." "Get yourself to where you want to be, before you need to be there." Got to empty-nester hometown before kids born. Considered relocating, bought out-of-state property, decided good enough, sold it. Choose, change (adjust attitude), persist. Key ingredient attitude.
-- Being local: proximity and community. Proximity benefits mostly invisible; valuable at life cycle events. Community valuable all the time; takes time. Kids growing up where you plan to grow old valuable.
-- Moving habit; travel as avoidance strategy for family challenges. Decision: "Make it work, right here." Invest travel energy and money into local life. Kids have ties to place he plans to live rest of life.
-- Time horizon contraction: investments that made no sense at 40 look different approaching 60.
+Gordo describes three transitions in a household: expansion, contraction, and a contracting time horizon. The first half of life is about self-discovery, and the second half is about considering what is best for the family. He suggests adopting the mindset of your future self, studying older peers and learning from their regrets, and keeping friends both older and younger. A useful question is "If I continue down this path then where am I likely to end up?" When his first child was born, he knew he didn't want to end up divorced again. Avoiding poor choices led him to good ones, in line with Charlie Munger's advice to be less stupid.
+
+**Expanding households:** "Living with toddlers will be the most stressful period of your marriage." The main task is to get through it with health and marriage intact, which took Gordo about a decade. He was grateful that he had worked hard early and learned to spend wisely. The family paused accumulating capital, worked to reduce stress in the marriage, and made time to have fun together and exercise. They downsized, took small amounts of time apart each week rather than large trips, shaped his work around activities he liked, such as coaching, and reduced choices that separated them. They spent money on childcare and preschool, which gave them time together, and bought a house half a block from a public elementary school in Boulder.
+
+**Contracting households:** "If you are living somewhere you expect to leave then go." His advice is "Live Where You Don't Need To Leave." With age, success includes having family nearby: "You'll want them close, but not too close." He also says, "Get yourself to where you want to be, before you need to be there." The family considered relocating and bought a property out of state, then decided their current place was good enough and sold it. Gordo's approach is to choose, adjust your attitude, and persist, with attitude as the key ingredient.
+
+Living locally brings proximity and community. The benefits of proximity are mostly invisible but valuable at major moments, while community matters all the time and takes time to build. Moving can become a habit, and travel can become a way to avoid family challenges. Gordo decided, "Make it work, right here," and put the energy and money he would have spent on travel into local life. His children now have ties to the place where he plans to spend the rest of his life.
+
+**Contracting time horizon:** Investments that made no sense at 40 can look different as a person approaches 60.
 
 Part of the [[sources|source index]].

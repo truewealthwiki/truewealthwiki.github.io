@@ -6,6 +6,11 @@ tags:
 updated: 2026-12-30
 ---
 
+## December 30, 2026: prose and citation polish (staged for review)
+
+- Changed links to source and book pages so they display the title of the post or book.
+- Rewrote the 165 source and book pages as prose summaries, retaining the privacy exclusions.
+
 ## December 30, 2026: first build (staged for review)
 
 - Created source pages for every True Wealth post and page in the archive, from December 6, 2022 to December 26, 2026, plus the Greatest Hits index as a guide to topics.

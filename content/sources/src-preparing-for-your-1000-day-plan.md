@@ -6,14 +6,12 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2026-12-03.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published December 3, 2026.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/preparing-for-your-1000-day-plan)
 
-## Key points
+## Summary
 
-- Goals marked Ego where achievement didn't satisfy. Write down who you want to be.
-- Three columns: plan, action steps, motivation. What's the prize.
-- Share with one person; one positive step each morning on #1 priority.
+Gordo labels some past goals as ego goals, because achieving them didn't satisfy him. To prepare a 1,000-Day Plan, write down who you want to be. Use three columns for the plan, the action steps, and the motivation, and ask what the prize is. Share the plan with one person, and take one positive step each morning on your top priority.
 
 Part of the [[sources|source index]].

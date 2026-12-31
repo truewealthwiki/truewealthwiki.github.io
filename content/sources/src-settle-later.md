@@ -6,17 +6,12 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2025-10-23.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published October 23, 2025.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/settle-later)
 
-## Key points
+## Summary
 
-- Quit later, not now. Careful with Mamba Mentality.
-- Person most often urging us to settle is ourselves.
-- Daughter's college vision. Hard task that feels easy + enjoy work + aptitude = on to something.
-- Meaning comes from doing the work required to earn results.
-- Notice when they latch onto difficult thing; support drive; environment; step back; love, believe, guide, hand off.
-- We can always settle later.
+Gordo advises against settling too early, and he is also careful about adopting an extreme mentality. The person most often urging us to settle is ourselves. When a hard task feels easy, you enjoy the work, and you have an aptitude for it, you may have found the right pursuit. Meaning comes from doing the work required to earn results. When young people latch onto something difficult, support their drive, provide the environment, and step back: love them, believe in them, guide them, and hand over responsibility. We can always settle later.
 
 Part of the [[sources|source index]].

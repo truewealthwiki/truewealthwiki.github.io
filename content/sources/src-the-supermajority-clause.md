@@ -6,15 +6,16 @@ tags:
   - gordo-writing
 updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published 2023-02-14.
+**Source type:** `gordo-writing`. True Wealth post by Gordo Byrn, published February 14, 2023.
 
 [Read the original on True Wealth](https://truewealth.substack.com/p/the-supermajority-clause)
 
-## Key points
+## Summary
 
-- Investment committee in his head; permanent members his three kids. Idea that impacts them needs two of three to vote in favor. Family decisions require a supermajority.
-- Mid-pandemic planning to dismantle family life. Progression Feeling, Emotion, Idea, Planning, Action without noticing. Process prevented disastrous action.
-- Son asked how he was doing; 2022 one of best years, 2021 one of most difficult; son said he seemed the same. Difference between best and worst year is in his head. Change: small marriage changes, self-improvement prescription, April 1000-day commitment to get back in shape. Minor scheduling changes, engaging project, social connection.
-- If considering detonating career, dismantling family, ending marriage: pause, consider what kids would want. Reframed into plan kids would support: life not better but thinking was. Make major decisions slowly. Talk it over with sensible people. "Don't make permanent decisions on the basis of temporary feelings. Change Slowly."
+Gordo imagines an investment committee in his head whose permanent members are his three children. An idea that affects them needs two of the three to vote in favor, so family decisions require a supermajority. In the middle of the pandemic, he began planning to dismantle his family life. He had moved from feeling to emotion to idea to planning and toward action without noticing. The committee process stopped him from taking a disastrous action.
+
+When his son asked how he was doing, Gordo reflected that 2022 had been one of his best years and 2021 one of his most difficult, yet his son said he had seemed the same. Gordo concluded that the difference between his best and worst years was largely in his own head. Small changes in his marriage, a personal self-improvement plan, and a 1,000-day commitment in April to get back in shape made the difference. Minor scheduling changes, an engaging project, and social connection helped.
+
+If someone is considering ending a career, dismantling a family, or leaving a marriage, Gordo advises pausing to consider what their children would want. He reframed his own thoughts into a plan his children would support, and realized that his life had not been as bad as his thinking. Major decisions should be made slowly and discussed with sensible people. "Don't make permanent decisions on the basis of temporary feelings. Change Slowly."
 
 Part of the [[sources|source index]].
