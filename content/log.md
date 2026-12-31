@@ -6,12 +6,18 @@ tags:
 updated: 2026-12-30
 ---
 
+## December 30, 2026: college capital resolved
+
+- Added a section on rolling leftover 529 money into a Roth individual retirement account (IRA) to [[kids-and-money|Kids and Money]] and [[protecting-family-wealth|Protecting Family Wealth]]. The bot team researched the section, and Gordo approved it on December 30, 2026, with a general note that state rules vary and can change at any time.
+- Kept both dated posts on buying unspent college capital, using the October 8, 2026, explanation of what "buy" means.
+- Moved item 7 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items. All ten items are now resolved.
+
 ## December 30, 2026: Christchurch cost of living resolved
 
 - Recorded Gordo's ruling of December 30, 2026: the lower Christchurch figure in the 2022 post is his Core Cost of Living, and the higher figure in the 2024 post is his Total Cost of Living.
 - Explained the distinction on [[wealth-in-time|Wealth In Time]], [[cash-flow-and-cash-coverage|Cash Flow and Cash Coverage]], [[core-capital|Core Capital]], and [[real-estate-and-where-to-live|Real Estate and Where to Live]], without household dollar amounts. Kept the Wealth In Time calculation unchanged.
 - Checked the wiki and confirmed that no page gives the purchase price of the Christchurch house.
-- Moved item 9 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items. Item 7 remains open.
+- Moved item 9 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items.
 
 ## December 30, 2026: optimization resolved
 

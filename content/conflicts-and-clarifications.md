@@ -5,15 +5,13 @@ tags:
   - overview
 updated: 2026-12-30
 ---
-This page lists places where Gordo's writing differs over time, or where readers could reasonably be confused. Open questions are listed first, followed by resolved items with Gordo's rulings. Each item gives the dates and links to the source pages.
+This page lists places where Gordo's writing differs over time, or where readers could reasonably be confused. Open questions are listed first, followed by resolved items with Gordo's rulings. As of December 30, 2026, all ten items are resolved. Each item gives the dates and links to the source pages.
 
 Status key: **clarification** (wording differs, and a ruling would settle how the wiki describes it), **context** (differs by stage of life or situation, not necessarily a conflict), **evolution** (his approach changed).
 
 ## Open items
 
-Items keep their original numbers when other items are resolved.
-
-- **7. College capital (clarification).** August 28, 2025: he will buy unspent college capital from his kids, and purchase whatever they don't spend for the next generation ([[src-protecting-your-wealth|Protecting Your Wealth]]). October 8, 2026: he agreed to "buy" what is left of a 529, meaning he will roll it forward for future descendants and allocate an equivalent amount of family capital ([[src-the-financial-transition-to-adulthood|The Financial Transition To Adulthood]]). The two fit together, but the 2026 post explains what "buy" means. Question: should the wiki use the 2026 explanation everywhere?
+None at present. Items keep their original numbers when other items are resolved.
 
 ## Resolved items
 
@@ -28,6 +26,8 @@ Items keep their original numbers when other items are resolved.
 - **5. Marriage filter (context).** December 17, 2024: in the early years the filter was fun; with babies and preschoolers it shifted to "will this benefit the marriage?"; later, fun returns ([[src-life-themes|Life Themes]]). **Ruling, December 30, 2026:** Gordo wrote, “In periods when stress is high around your marriage, it can be tempting to focus personal time and spending around ourselves. This is a mistake. Our lives will get a much better return from asking the question, "Will this benefit the marriage?" and focusing time/spending on activities that will benefit the marriage.”
 
 - **6. Extreme exercise and health (clarification).** August 27, 2026: large cohort studies show a benefit from daily movement but nothing from extreme daily training, and he hasn't found justifications for his own extreme exercise habit ([[src-redefining-aging|Redefining Aging]]). Elsewhere he writes about ambitious performance goals, such as world-best age-group times (February 4, 2025, [[src-the-next-1000-days|The Next 1,000 Days]]). **Ruling, December 30, 2026:** Gordo wrote, "Longevity is about building a strength reserve for later life and ample daily movement. For the context of True Wealth, that is what matters and is covered in my article." The article he refers to is [[src-redefining-aging|Redefining Aging]].
+
+- **7. College capital (clarification).** August 28, 2025: he will buy unspent college capital from his kids, and purchase whatever they don't spend for the next generation ([[src-protecting-your-wealth|Protecting Your Wealth]]). October 8, 2026: he agreed to "buy" what is left of a 529, meaning he will roll it forward for future descendants and allocate an equivalent amount of family capital ([[src-the-financial-transition-to-adulthood|The Financial Transition To Adulthood]]). The two fit together, but the 2026 post explains what "buy" means. **Ruling, December 30, 2026:** Gordo approved adding a section on rolling leftover 529 money into a Roth individual retirement account (IRA), researched by the bot team, with the note that state rules vary and can change at any time. The wiki keeps both posts and uses the October 8, 2026, explanation of what "buy" means.
 
 - **8. Yelling count (clarification, private detail).** June 4, 2024 and December 4, 2025 give different counts of times he yelled at his kids ([[src-family-trips|Family Trips]], [[src-teen-tactics-part-two|Teen Tactics - Part Two]]). Both are family details. The wiki leaves the counts out and keeps only the lesson, don't act on anger. **Ruling, December 30, 2026:** Gordo wrote, "Yelling: drop the counts and keep the lesson. It is much easier to not be something than to decide if it is OK to be something just-this-once or in a particular situation."
 
