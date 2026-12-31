@@ -50,6 +50,7 @@ Thinking better means making fewer errors, doing less damage, and being able to 
 ## Ownership and choice
 
 - Redirect with "What are you planning on doing today?" and "What's important now?" Filters include whether something will strengthen the marriage ([[src-choice-theory|Choice Theory]]).
+- When stress around the marriage is high, it can be tempting to focus personal time and spending on ourselves, but Gordo considers this a mistake. Ask "Will this benefit the marriage?" and focus time and spending on activities that benefit the marriage, as he clarified on December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]). See [[marriage|Marriage]] for the history of this filter.
 - Make mistakes visible, and talk about them ([[src-making-fewer-mistakes|Making Fewer Mistakes]]).
 
 ## Awareness and error

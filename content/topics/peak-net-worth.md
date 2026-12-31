@@ -23,6 +23,7 @@ Gordo has accepted a lower net worth more than once in order to gain time. He ne
 - From 15 to 40 he saved half of his earnings ([[src-spending-that-matters|Spending That Matters]]). From 1990 to 2008 he routed half of gross income to new investment capital ([[src-family-financial-review|Family Financial Review Template]]).
 - Pay yourself first. Don't borrow personally until the first credit crisis after your 30th birthday, then borrow modestly for real assets priced down ([[src-family-financial-review|Family Financial Review Template]]).
 - Over 40 to 50 working years, you won't miss luxuries not purchased, but you will miss the strength, vitality, and energy of youth ([[src-family-financial-review|Family Financial Review Template]]).
+- For True Wealth, longevity means building a strength reserve for later life and getting ample daily movement, as Gordo explains in [[src-redefining-aging|Redefining Aging]] (August 27, 2026) and confirmed on December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]). Ambitious performance goals, such as world-best age-group times, are a separate pursuit and aren't part of this case for longevity ([[src-the-next-1000-days|The Next 1,000 Days]], [[conflicts-and-clarifications|Conflicts and Clarifications]]).
 
 ## Then what?
 

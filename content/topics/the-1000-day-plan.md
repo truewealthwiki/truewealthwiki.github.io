@@ -35,6 +35,11 @@ The 1,000-Day Plan is Gordo's way of working toward a life over long blocks of t
 - Take the best idea, make it a habit, and repeat it for 1,000 days ([[src-building-exceptional-relationships|Building Exceptional Relationships]]).
 - "I challenge you to execute on three daily actions for the next 1000 days" ([[src-part-two-of-thinking-better|Part Two of Thinking Better]]).
 
+## Health and performance
+
+- For True Wealth, longevity means building a strength reserve for later life and getting ample daily movement, as Gordo explains in [[src-redefining-aging|Redefining Aging]] (August 27, 2026) and confirmed on December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
+- Ambitious performance goals, such as world-best age-group times, are a separate pursuit and aren't part of this case for longevity ([[src-the-next-1000-days|The Next 1,000 Days]], [[conflicts-and-clarifications|Conflicts and Clarifications]]). See [[health-as-wealth|Health as Wealth]].
+
 ## Related
 
 - [[the-top-ten-list|The Top Ten List]]

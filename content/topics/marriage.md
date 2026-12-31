@@ -34,7 +34,12 @@ Gordo treats marriage as a skill and as the relationship that anchors family lif
 
 - A later and better theme than fear of divorce is together: build, share, enjoy, figure things out, and deal with setbacks together. Filter: will this move us together? ([[src-1000-weeks-together|1000 Weeks Together]])
 - Four things: time is on our side, focus on our stars, do what benefits the marriage, and don't act on anger ([[src-when-to-say-when|When To Say When]]).
-- Marriage mantras over time: don't get divorced; choose things that benefit the marriage; have fun, together ([[src-life-themes|Life Themes]]). See [[conflicts-and-clarifications|Conflicts and Clarifications]].
+- Marriage mantras over time: don't get divorced; choose things that benefit the marriage; have fun, together ([[src-life-themes|Life Themes]]).
+
+## Filters across life stages and stressful periods
+
+- On December 17, 2024, Gordo described how the filter changed across stages of life: fun in the early years, "will this benefit the marriage?" with babies and preschoolers, and fun returning later ([[src-life-themes|Life Themes]]).
+- When stress around the marriage is high, it can be tempting to focus personal time and spending on ourselves, but Gordo considers this a mistake. Ask "Will this benefit the marriage?" and focus time and spending on activities that benefit the marriage, as he clarified on December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
 
 ## Family system
 

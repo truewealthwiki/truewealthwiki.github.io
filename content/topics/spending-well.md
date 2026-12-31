@@ -14,6 +14,9 @@ Gordo treats spending as a way to buy time and change daily life, not as a measu
 - Spending that changed his reality included childcare that let him spend time with his wife and exercise consistently. In a 2012 cash crunch he trimmed discretionary spending but kept childcare ([[src-spending-that-matters|Spending That Matters]]).
 - His discretionary budget targets avoiding the meltdown conditions: driving, bickering, traffic, fatigue, and hunger. Never criticize someone who is helping you achieve your goals ([[src-spending-that-matters|Spending That Matters]]).
 
+- When stress around the marriage is high, it can be tempting to focus personal time and spending on ourselves, but Gordo considers this a mistake. Ask "Will this benefit the marriage?" and focus time and spending on activities that benefit the marriage, as he clarified on December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
+- On December 17, 2024, Gordo described how the filter changed across stages of life: fun in the early years, "will this benefit the marriage?" with babies and preschoolers, and fun returning later ([[src-life-themes|Life Themes]]).
+
 ## Spending that creates spending
 
 - His mantra is "Don't Capitalize Luxury Expenditure." He notes that joining a ski club violated it ([[src-spending-that-creates-spending|Spending That Creates Spending]]).

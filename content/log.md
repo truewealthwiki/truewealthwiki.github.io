@@ -6,6 +6,18 @@ tags:
 updated: 2026-12-30
 ---
 
+## December 30, 2026: exercise and longevity resolved
+
+- Recorded Gordo's ruling of December 30, 2026: for True Wealth, longevity means building a strength reserve for later life and getting ample daily movement, as covered in [[src-redefining-aging|Redefining Aging]].
+- Updated [[health-as-wealth|Health as Wealth]], [[the-1000-day-plan|The 1,000-Day Plan]], and [[peak-net-worth|Peak Net Worth, Saving, and Spending]], describing performance goals as a separate pursuit.
+- Moved item 6 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items. Four open items remain, numbered 7 through 10.
+
+## December 30, 2026: marriage filter resolved
+
+- Recorded Gordo's ruling of December 30, 2026: when stress around the marriage is high, ask "Will this benefit the marriage?" and focus time and spending on activities that benefit the marriage.
+- Updated [[marriage|Marriage]], [[spending-well|Spending Well]], and [[thinking-better|Thinking Better]], keeping the dated history of how the filter changed across life stages.
+- Moved item 5 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items.
+
 ## December 30, 2026: Wealth In Time divisor resolved
 
 - Recorded Gordo's ruling of December 30, 2026: the standard calculation of Wealth In Time (WIT) is net worth divided by annual spending. When considering reducing spending to increase WIT, use Core Cost of Living as the divisor.

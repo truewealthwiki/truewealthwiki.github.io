@@ -21,6 +21,8 @@ Gordo treats health, strength, and vitality as wealth. Financial wealth affects 
 
 ## Aging
 
+- For True Wealth, longevity means building a strength reserve for later life and getting ample daily movement, as Gordo explains in [[src-redefining-aging|Redefining Aging]] (August 27, 2026) and confirmed on December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
+- Ambitious performance goals, such as world-best age-group times, are a separate pursuit and aren't part of this case for longevity ([[src-the-next-1000-days|The Next 1,000 Days]], [[conflicts-and-clarifications|Conflicts and Clarifications]]).
 - What if much of aging is disuse? Strength reserve is an insurance policy ([[src-redefining-aging|Redefining Aging]]).
 - He reports that large cohort studies show a benefit from daily movement, and nothing extra from extreme daily training. Extreme exercise also costs time ([[src-redefining-aging|Redefining Aging]]).
 - Consistency rules. Remove choices that screw up the ability to move a lot ([[src-redefining-aging|Redefining Aging]]).
