@@ -25,6 +25,7 @@ Gordo's side gig series starts with the end in mind: will you enjoy the success?
 - Demonstrate competency, talk helpfully, and solve problems. Offering comes after the habits: be the brand, help others, and keep learning ([[src-building-a-side-gig-part-three|Building A Side Gig - Part Three]]).
 - "Save everything." Helping others builds a library and saves future time ([[src-building-a-side-gig-part-three|Building A Side Gig - Part Three]]).
 - The easiest time to say no is before yes. Exit mistakes quickly ([[src-building-a-side-gig-part-three|Building A Side Gig - Part Three]]).
+- On December 30, 2026, Gordo clarified that saying no and saying yes fit together across the year. During periods of high personal productivity, you will need to say no to many things, including attractive opportunities. Balance those periods with other times of the year when you say yes to shared experiences with the people closest to you ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
 
 ## Declaring victory
 

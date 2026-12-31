@@ -11,6 +11,7 @@ Gordo reviews his life on a schedule and writes the results down. His templates 
 
 - The annual deep dive is done offline. It starts with a time inventory: how did I spend my days, weeks, and months, and am I OK with that allocation? ([[src-personal-review-template|Personal Review Template]])
 - Headers include Big Picture, Key Likes, Geography, Body, Mind, Spirit, Places, Personal Asset Allocation, expense and income projection, Personal Top Ten List, Actions, and Hazards ([[src-personal-review-template|Personal Review Template]]).
+- Gordo's October 1, 2024, statement that his Top Ten List had "shortened to three items" ([[src-personal-review-template|Personal Review Template]]) describes the three priorities in focus. The list itself keeps ten items, and each other item gets a next step scheduled in the calendar ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
 - Financial security means spending less than earnings, fearing debt, and keeping a margin of safety. A successful marriage means being kind, creating frequent opportunities for communication, and sharing fun stuff ([[src-personal-review-template|Personal Review Template]]).
 - Goals exist for the lifestyle they imply. Satisfaction is linked with being on the path ([[src-personal-review-template|Personal Review Template]]).
 - Couples retreats of 48 hours, with the internet unplugged, clear small issues while they are small ([[src-personal-review-template|Personal Review Template]]).
@@ -33,6 +34,7 @@ Gordo reviews his life on a schedule and writes the results down. His templates 
 
 - He keeps training logs, weekly review notes, a monthly cash review, a quarterly strategic review, and an annual family review ([[src-watching-tv-with-the-sound-off|Watching TV With The Sound Off]]).
 - He reviews his life no more frequently than once per quarter ([[book-live-long-and-prosper|Live Long and Prosper]]).
+- **Social media rule:** in periods of high personal productivity, complete your daily action on your #1 Priority before logging on to social media. This puts the daily [[the-top-ten-list|Top Ten List]] action first, under Gordo's ruling of December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]). Earlier steps toward this rule were deleting X and Instagram before a trip in 2025 ([[src-dream-it-then-do-it|Dream It Then Do It]]) and the Social Media Lite game in 2026 ([[src-social-media-lite|Social Media Lite]]).
 - An annual unplugged week gives space to ask where life is heading ([[src-live-long-and-prosper-part-one-self|Live Long & Prosper, Part One: Self]], [[src-taming-greed|Taming Greed]]).
 
 ## Write it down

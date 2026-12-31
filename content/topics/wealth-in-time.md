@@ -1,18 +1,25 @@
 ---
 title: "Wealth In Time"
-description: "Gordo's way of measuring wealth in years of spending: net worth divided by spending."
+description: "Gordo's way of measuring wealth in years of spending: net worth divided by annual spending."
 tags:
   - topic
 updated: 2026-12-30
 ---
-Wealth In Time (WIT) measures wealth in years rather than dollars. Gordo calculates it as net worth divided by spending. A household with a \$1 million net worth that spends \$250,000 a year has four years of WIT ([[src-whats-the-cost-in-time|What's The Cost In Time]]).
+Wealth In Time (WIT) measures wealth in years rather than dollars. The standard calculation is net worth divided by annual spending ([[conflicts-and-clarifications|Conflicts and Clarifications]]). A household with a \$1 million net worth that spends \$250,000 a year has four years of WIT ([[src-whats-the-cost-in-time|What's The Cost In Time]]).
 
 ## The calculation
 
+- **Standard calculation:** net worth divided by annual spending equals Wealth In Time.
+- **When considering reducing spending:** if you are thinking about reducing spending to increase your WIT, divide net worth by Core Cost of Living instead.
+- Gordo clarified this distinction on December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
+
+## History of the calculation
+
 - **Net worth divided by spending equals Wealth In Time.** Gordo introduced the measure in "What's The Cost In Time" (December 20, 2022), one of the posts he lists under Start Here on his Greatest Hits page ([[src-whats-the-cost-in-time|What's The Cost In Time]]).
 - In [[src-core-capital-part-one|Core Capital, Part One]] (February 21, 2023) he writes it as net worth divided by current annual spending.
-- In [[src-the-wealth-ladder|Climbing The Wealth Ladder]] (August 14, 2025) he uses Core Cost of Living as the spending figure, and gives a hypothetical example: a middle-class family with a \$500,000 net worth and a \$75,000 annual cost of living has a WIT of 6.7 years. See [[conflicts-and-clarifications|Conflicts and Clarifications]].
+- In [[src-the-wealth-ladder|Climbing The Wealth Ladder]] (August 14, 2025) he uses Core Cost of Living as the spending figure, and gives a hypothetical example: a middle-class family with a \$500,000 net worth and a \$75,000 annual cost of living has a WIT of 6.7 years.
 - His podcast interviews use the same idea: measure net worth in years of spending ([[src-gw-podcast-interviews|Gordo's podcast interviews]]).
+- On December 30, 2026, Gordo settled which divisor to use: start with annual spending, and use Core Cost of Living when considering reducing spending to increase WIT ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
 
 ## Why time
 

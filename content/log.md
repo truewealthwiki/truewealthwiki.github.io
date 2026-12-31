@@ -6,6 +6,30 @@ tags:
 updated: 2026-12-30
 ---
 
+## December 30, 2026: Wealth In Time divisor resolved
+
+- Recorded Gordo's ruling of December 30, 2026: the standard calculation of Wealth In Time (WIT) is net worth divided by annual spending. When considering reducing spending to increase WIT, use Core Cost of Living as the divisor.
+- Updated [[wealth-in-time|Wealth In Time]], [[the-wealth-ladder|The Wealth Ladder]], and [[cash-flow-and-cash-coverage|Cash Flow and Cash Coverage]], while keeping the dated source history.
+- Moved item 1 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items. The other items keep their original numbers.
+
+## December 30, 2026: Top Ten List priorities resolved
+
+- Recorded Gordo's ruling of December 30, 2026: the Top Ten List keeps ten items, with three priorities in focus at a time. Each other item gets a next step scheduled in the calendar, and every day includes at least a small action on the #1 Priority.
+- Updated [[the-top-ten-list|The Top Ten List]], [[the-1000-day-plan|The 1,000-Day Plan]], and [[reviews-and-planning|Reviews and Planning]]. The 2024 line about shortening the list to three items is now presented as working on three priorities from the list.
+- Moved item 2 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items.
+
+## December 30, 2026: saying no and a season of yes resolved
+
+- Recorded Gordo's ruling of December 30, 2026: saying no and saying yes fit together across the year. High-productivity periods require saying no, even to attractive opportunities, and other periods are for saying yes to shared experiences with the people closest to you.
+- Updated [[seasonal-excellence-and-change|Change, Setbacks, and Letting Go]], [[joy-fun-and-gratitude|Joy, Fun, and Gratitude]], [[family-values-and-mantras|Family Values and Mantras]], [[giving-service-and-connection|Giving, Service, and Connection]], and [[work-and-side-gigs|Work, Side Gigs, and Subcontracting]]. Kept the "It's OK to Say No" family mantra in its own context.
+- Moved item 3 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items.
+
+## December 30, 2026: social media resolved
+
+- Recorded Gordo's ruling of December 30, 2026: in periods of high personal productivity, complete the daily action on the #1 Priority before logging on to social media.
+- Added the rule to [[thinking-better|Thinking Better]], [[seasonal-excellence-and-change|Change, Setbacks, and Letting Go]], [[reviews-and-planning|Reviews and Planning]], [[the-top-ten-list|The Top Ten List]], and [[the-1000-day-plan|The 1,000-Day Plan]], describing deleting the apps in 2025 and Social Media Lite in 2026 as earlier steps.
+- Moved item 4 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items. Six open items remain, numbered 5 through 10.
+
 ## December 30, 2026: prose and citation polish (staged for review)
 
 - Changed links to source and book pages so they display the title of the post or book.

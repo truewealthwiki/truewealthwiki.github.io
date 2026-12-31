@@ -24,6 +24,14 @@ The Top Ten List is Gordo's life-vision list: things that would improve your lif
 
 ## From the list to priorities
 
+Gordo clarified on December 30, 2026, how to work with the list ([[conflicts-and-clarifications|Conflicts and Clarifications]]):
+
+- Keep ten items on the Top Ten List, and choose three priorities from it to focus on at a time.
+- For each of the other items, schedule the next step in your calendar.
+- Every day, move forward with at least a small action on your #1 Priority.
+- **Social media rule:** in periods of high personal productivity, complete your daily action on your #1 Priority before logging on to social media. Gordo added this on December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]). Earlier steps toward this rule were deleting X and Instagram before a trip in 2025 ([[src-dream-it-then-do-it|Dream It Then Do It]]) and the Social Media Lite game in 2026 ([[src-social-media-lite|Social Media Lite]]).
+- On October 1, 2024, Gordo wrote, "My Top Ten list has shortened to three items" ([[src-personal-review-template|Personal Review Template]]). In light of his later clarification, this describes working on three priorities chosen from the list, while the list itself stays at ten items.
+
 - "The work you do on your Top Ten List is not your 1,000-Day plan. What your work provides is context to help you assess how you are spending your time" ([[book-1000-day-planner|The 1,000-Day Planner]]).
 - Work on no more than three things at a time. These three priorities make up the Closed To-Do List, and the #1 Priority is the item with the greatest possibility to transform your life ([[book-1000-day-planner|The 1,000-Day Planner]]).
 - Complete or remove a priority before adding a new one. The other items are scheduled for the next decision point ([[book-1000-day-planner|The 1,000-Day Planner]]).

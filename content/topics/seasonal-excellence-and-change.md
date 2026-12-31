@@ -29,8 +29,10 @@ Gordo treats change as slow and deliberate, and setbacks as information. "We Are
 ## Seasons
 
 - A default of saying no can hide the cost of the status quo. A season of yes lets you step outside that life. Yes and no walk hand in hand ([[src-seasonal-excellence|Seasonal Excellence]]).
+- On December 30, 2026, Gordo clarified that saying no and saying yes fit together across the year. During periods of high personal productivity, you will need to say no to many things, including attractive opportunities. Balance those periods with other times of the year when you say yes to shared experiences with the people closest to you ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
 - His biggest yes, in 2000, was a year off for triathlon ([[src-seasonal-excellence|Seasonal Excellence]]).
 - At the end, only relationships remain ([[src-seasonal-excellence|Seasonal Excellence]]).
+- **Social media rule:** in periods of high personal productivity, complete your daily action on your #1 Priority before logging on to social media. This puts the daily [[the-top-ten-list|Top Ten List]] action first, under Gordo's ruling of December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]). Earlier steps toward this rule were deleting X and Instagram before a trip in 2025 ([[src-dream-it-then-do-it|Dream It Then Do It]]) and the Social Media Lite game in 2026 ([[src-social-media-lite|Social Media Lite]]).
 
 ## Transitions
 

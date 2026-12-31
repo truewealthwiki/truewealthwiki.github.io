@@ -16,6 +16,10 @@ Gordo and his wife use six mantras to build healthy relationships between genera
 - **We Can Do Difficult Things.** Leaders are seen to do difficult things. "Integrity starts small" ([[src-all-family-is-optional|All Family Is Optional]]).
 - **Talk Like Everyone Is In The Room.** It ends most unforced errors ([[src-all-family-is-optional|All Family Is Optional]]).
 
+## Saying no and yes across the year
+
+- On December 30, 2026, Gordo clarified that saying no and saying yes fit together across the year. During periods of high personal productivity, you will need to say no to many things, including attractive opportunities. Balance those periods with other times of the year when you say yes to shared experiences with the people closest to you ([[conflicts-and-clarifications|Conflicts and Clarifications]]). This concerns how Gordo divides his own time, separately from the family mantra "It's OK to Say No."
+
 ## The anti-legacy
 
 - "My most valuable legacy is what I didn't pass along. Choosing to break the chain" ([[src-the-anti-legacy|The Anti-Legacy]]).

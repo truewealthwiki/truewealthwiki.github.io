@@ -15,7 +15,7 @@ True Wealth Wiki brings together Gordo Byrn's writing on wealth, time, and livin
 
 ## Money and time
 
-- [[wealth-in-time|Wealth In Time]]: Net worth divided by spending, the Window of Time, and the Money Value of Time.
+- [[wealth-in-time|Wealth In Time]]: Net worth divided by annual spending, the Window of Time, and the Money Value of Time.
 - [[thinking-in-time|Thinking In Time]]: Valuing assets and interest rates in years of income.
 - [[core-capital|Core Capital]]: A cash reserve, a debt-free place to live, and a simple portfolio.
 - [[cash-flow-and-cash-coverage|Cash Flow and Cash Coverage]]: Core Cost of Living and planning for setbacks.

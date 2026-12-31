@@ -17,6 +17,7 @@ Gordo writes that serving others keeps people connected and relevant, especially
 - We value connection more than money ([[src-be-the-spark|Be The Spark]]).
 - The people who make life possible form an inner circle. Connection comes from having fun together ([[src-the-people-who-make-life-possible|The People Who Make Life Possible]]).
 - Relationships are wealth ([[src-evidence-of-action|Evidence of Action]]).
+- On December 30, 2026, Gordo clarified that saying no and saying yes fit together across the year. During periods of high personal productivity, you will need to say no to many things, including attractive opportunities. Balance those periods with other times of the year when you say yes to shared experiences with the people closest to you ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
 
 ## Being useful
 

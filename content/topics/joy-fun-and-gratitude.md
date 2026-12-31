@@ -19,6 +19,7 @@ Gordo learned in 2000 that the capacity to experience joy in everyday living is 
 - Separate the thing from the effect. The desire to be fun and social can be a need for acceptance found in the wrong setting ([[src-a-philosophy-of-fun|A Philosophy of Fun]]).
 - Seriousness can be a by-product of reliability. Different, not better. "Whatever YOU are at your CORE. It's enough" ([[src-a-philosophy-of-fun|A Philosophy of Fun]]).
 - Shared joy with people we respect matters more than achievement ([[src-pick-one|Pick One]]).
+- On December 30, 2026, Gordo clarified that saying no and saying yes fit together across the year. During periods of high personal productivity, you will need to say no to many things, including attractive opportunities. Balance those periods with other times of the year when you say yes to shared experiences with the people closest to you ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
 
 ## Gratitude
 

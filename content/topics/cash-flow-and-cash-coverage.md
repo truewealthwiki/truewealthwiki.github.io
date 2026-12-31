@@ -15,6 +15,7 @@ Cash coverage measures how long a family could last if income went to zero. Gord
 ## Core Cost of Living
 
 - Core Cost of Living includes healthcare, taxes, utilities, car, insurance, food, clothing, kids' activities, childcare, and mortgage, rent, or loans ([[src-family-financial-review|Family Financial Review Template]]).
+- The standard calculation of [[wealth-in-time|Wealth In Time]] is net worth divided by annual spending. Use Core Cost of Living as the divisor when considering reducing spending to increase WIT, as Gordo clarified on December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
 - Covering Core Cost of Living with passive income is secure, and it takes decades ([[src-cash-flow-and-cash-coverage|Cash Flow and Cash Coverage]]).
 - Debt limits the ability to shrink spending. Map a Plan B, C, and D to meet Core Cost of Living ([[src-cash-flow-and-cash-coverage|Cash Flow and Cash Coverage]]).
 

@@ -25,7 +25,8 @@ Thinking better means making fewer errors, doing less damage, and being able to 
 - Very little of what we pay attention to can be influenced. For small items, try a 30-day test; for major decisions, up to six months; for family strategy, years and decades ([[src-six-weeks|Six Weeks]]).
 - Read, do, write, teach, and expose yourself to criticism. Thinking better requires being wrong a lot ([[src-part-three-of-thinking-better|Part Three of Thinking Better]]).
 - He is not seeking to be informed. Daily information is nearly all noise. Keep a small funnel of reliable sources and unfollow actively ([[src-part-six-of-thinking-better|Part Six of Thinking Better]]).
-- The Social Media Lite game: exercise, do all real-world work, write the equivalent of one article, and only then use social media ([[src-social-media-lite|Social Media Lite]]). See [[conflicts-and-clarifications|Conflicts and Clarifications]].
+- **Social media rule:** in periods of high personal productivity, complete your daily action on your #1 Priority before logging on to social media. Gordo set this rule on December 30, 2026, to protect the daily action described under [[the-top-ten-list|The Top Ten List]] ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
+- Earlier steps toward this rule were Gordo deleting X and Instagram before a trip, described on September 11, 2025 ([[src-dream-it-then-do-it|Dream It Then Do It]]), and the Social Media Lite game of June 4, 2026, in which he exercises, does all real-world work, and writes the equivalent of one article before using social media ([[src-social-media-lite|Social Media Lite]]).
 
 ## Slow decisions
 

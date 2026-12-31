@@ -9,7 +9,8 @@ The Wealth Ladder is Gordo's four-part series on Nick Maggiulli's book *The Weal
 
 ## Adding time
 
-- Once you have calculated net worth, bring time into the frame by calculating [[wealth-in-time|Wealth In Time]]: net worth divided by Core Cost of Living ([[src-the-wealth-ladder|Climbing The Wealth Ladder]]).
+- Once you have calculated net worth, bring time into the frame by calculating [[wealth-in-time|Wealth In Time]] ([[src-the-wealth-ladder|Climbing The Wealth Ladder]]). The standard calculation is net worth divided by annual spending. When considering reducing spending to increase WIT, divide by Core Cost of Living, as Gordo clarified on December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
+- In [[src-the-wealth-ladder|Climbing The Wealth Ladder]] (August 14, 2025), Gordo described Wealth In Time as net worth divided by Core Cost of Living.
 - Wealth follows a power law. More money is much better at the lowest levels and matters less at the higher ones ([[src-the-wealth-ladder|Climbing The Wealth Ladder]]).
 - Ask why you wanted the money you have ([[src-the-wealth-ladder|Climbing The Wealth Ladder]]).
 
