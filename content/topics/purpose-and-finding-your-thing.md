@@ -26,6 +26,10 @@ Gordo writes that clarity enables consistent action, and that purpose follows fr
 - Caring about others' opinions is a sign of not doing your thing. Losing your thing is an opportunity ([[src-do-the-thing|Do The Thing]]).
 - Dream it, then do it. He set three ideas and gave them about 3,000 hours over three years. Scale, dose, and frequency matter ([[src-dream-it-then-do-it|Dream It Then Do It]]).
 
+## Optimization and priorities
+
+- On December 30, 2026, Gordo clarified that the illusion of optimization applies across everything. Set priorities, focus on those, and let everything else be good enough ([[conflicts-and-clarifications|Conflicts and Clarifications]]). For the [[the-top-ten-list|Top Ten List]], the focus is the three priorities chosen at a time, while each other item gets a next step scheduled in the calendar.
+
 ## Ownership
 
 - His 2018 Success Checklist: Daily Effort, Seeking Mastery, Exposure to Nature, and Connection to Others. External success without internal satisfaction means a checklist element is unmet ([[src-getting-past-ok|Getting Past OK]]).

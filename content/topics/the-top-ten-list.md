@@ -30,6 +30,7 @@ Gordo clarified on December 30, 2026, how to work with the list ([[conflicts-and
 - For each of the other items, schedule the next step in your calendar.
 - Every day, move forward with at least a small action on your #1 Priority.
 - **Social media rule:** in periods of high personal productivity, complete your daily action on your #1 Priority before logging on to social media. Gordo added this on December 30, 2026 ([[conflicts-and-clarifications|Conflicts and Clarifications]]). Earlier steps toward this rule were deleting X and Instagram before a trip in 2025 ([[src-dream-it-then-do-it|Dream It Then Do It]]) and the Social Media Lite game in 2026 ([[src-social-media-lite|Social Media Lite]]).
+- On December 30, 2026, Gordo clarified that the illusion of optimization applies across everything. Set priorities, focus on those, and let everything else be good enough ([[conflicts-and-clarifications|Conflicts and Clarifications]]). This fits the approach above: focus on three priorities at a time, and schedule the next step for each of the other items.
 - On October 1, 2024, Gordo wrote, "My Top Ten list has shortened to three items" ([[src-personal-review-template|Personal Review Template]]). In light of his later clarification, this describes working on three priorities chosen from the list, while the list itself stays at ten items.
 
 - "The work you do on your Top Ten List is not your 1,000-Day plan. What your work provides is context to help you assess how you are spending your time" ([[book-1000-day-planner|The 1,000-Day Planner]]).

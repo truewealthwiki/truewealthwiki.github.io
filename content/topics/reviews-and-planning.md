@@ -22,6 +22,10 @@ Gordo reviews his life on a schedule and writes the results down. His templates 
 - Likes: write, train, do things together. Dislikes: drive, admin, and taking care of people who have the capacity to take care of themselves ([[src-my-personal-plan-2025|My Personal Plan 2025]]).
 - How to be: more fun, less mean, more relaxed ([[src-my-personal-plan-2025|My Personal Plan 2025]]).
 
+## Optimization and priorities
+
+- On December 30, 2026, Gordo clarified that the illusion of optimization applies across everything. Set priorities, focus on those, and let everything else be good enough ([[conflicts-and-clarifications|Conflicts and Clarifications]]). For the [[the-top-ten-list|Top Ten List]], the focus is the three priorities chosen at a time, while each other item gets a next step scheduled in the calendar.
+
 ## Family financial review
 
 - Look back 10, 20, and 30 years rather than predicting. Avoid picking winners ([[src-family-financial-review|Family Financial Review Template]]).

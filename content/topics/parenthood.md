@@ -26,7 +26,7 @@ Gordo's parenting goal is that his kids move out equipped with the skills to sel
 
 - Don't retaliate, and persist. "It is easy to shout down a little kid." Acting on anger is a dangerous habit that spreads ([[src-the-power-of-deescalation|The Power of De-Escalation]]).
 - Slow down, pause before acting, and teach indirectly after the energy has left the situation ([[src-the-power-of-deescalation|The Power of De-Escalation]], [[src-creating-the-family-you-want|Creating The Family You Want]]).
-- Don't act on anger: don't yell, don't hit, don't respond ([[src-fatherhood|Fatherhood]]).
+- Don't act on anger: don't yell, don't hit, don't respond ([[src-fatherhood|Fatherhood]]). Gordo adds that it is much easier to not be something than to decide whether it is OK to be something just this once or in a particular situation ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
 
 ## A different kind of discipline
 

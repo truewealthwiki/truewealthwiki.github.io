@@ -28,6 +28,11 @@ Core Capital is money you can't afford to lose. Gordo builds it in order: a cash
 - Around his 40th birthday he faced sudden unemployment, an unexpected liability, and a large write-off of his balance sheet. He placed the equivalent of his Core Capital into a trust and reviewed his will and estate documents. He recommends documenting your wishes if you have any assets ([[src-core-capital-part-two|Core Capital - Part Two]]). See [[protecting-family-wealth|Protecting Family Wealth]].
 - **Real estate as insurance.** A two-unit rental property, cash positive from day one, could house the kids and provide income if both parents were incapacitated. Instead of a vacation home and life insurance, the investment generated cash flow, and "The cash flow allowed us to spend more TIME with our kids when they were young" ([[src-core-capital-part-two|Core Capital - Part Two]]).
 
+## Core Cost of Living and Total Cost of Living
+
+- **Core Cost of Living and Total Cost of Living.** Core Cost of Living covers the core expenses of running a household, such as housing, food, healthcare, taxes, and utilities. Total Cost of Living is the broader measure, including discretionary and other spending beyond those core expenses. On December 30, 2026, Gordo explained that the lower Christchurch figure in [[src-whats-the-cost-in-time|What's The Cost In Time]] (December 20, 2022) was his Core Cost of Living, while the higher figure in [[src-cash-flow-and-cash-coverage|Cash Flow and Cash Coverage]] (October 15, 2024) was his Total Cost of Living. The two posts therefore measure different things ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
+- For Wealth In Time, the standard calculation remains net worth divided by annual spending. Divide by Core Cost of Living when considering reducing spending to increase WIT ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
+
 ## Household stages
 
 - Gordo describes three transitions: household expansion, household contraction, and time horizon contraction. "Live where you don't need to leave" ([[src-core-capital-part-three|Core Capital - Part Three]]). See [[real-estate-and-where-to-live|Real Estate and Where to Live]].

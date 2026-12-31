@@ -6,11 +6,30 @@ tags:
 updated: 2026-12-30
 ---
 
+## December 30, 2026: Christchurch cost of living resolved
+
+- Recorded Gordo's ruling of December 30, 2026: the lower Christchurch figure in the 2022 post is his Core Cost of Living, and the higher figure in the 2024 post is his Total Cost of Living.
+- Explained the distinction on [[wealth-in-time|Wealth In Time]], [[cash-flow-and-cash-coverage|Cash Flow and Cash Coverage]], [[core-capital|Core Capital]], and [[real-estate-and-where-to-live|Real Estate and Where to Live]], without household dollar amounts. Kept the Wealth In Time calculation unchanged.
+- Checked the wiki and confirmed that no page gives the purchase price of the Christchurch house.
+- Moved item 9 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items. Item 7 remains open.
+
+## December 30, 2026: optimization resolved
+
+- Recorded Gordo's ruling of December 30, 2026: the illusion of optimization applies across everything. Set priorities, focus on those, and let everything else be good enough.
+- Added this position to [[thinking-better|Thinking Better]], [[reviews-and-planning|Reviews and Planning]], [[the-top-ten-list|The Top Ten List]], [[the-1000-day-plan|The 1,000-Day Plan]], [[purpose-and-finding-your-thing|Purpose and Finding Your Thing]], and [[becoming-exceptional|Becoming Exceptional]], tying it to focusing on three priorities at a time.
+- Moved item 10 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items and labeled all items with their original numbers so those numbers display correctly.
+
+## December 30, 2026: yelling count resolved
+
+- Recorded Gordo's ruling of December 30, 2026, to drop the yelling counts and keep the lesson. Checked topic and source pages to confirm that no yelling counts appear.
+- Updated [[parenthood|Parenthood]] and [[teens-and-young-adults|Teens and Young Adults]] with the lesson not to act on anger and his principle that it is much easier to not be something than to decide whether it is OK just this once or in a particular situation.
+- Moved item 8 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items. Item 7 stays open pending Gordo's review of a section on 529-to-Roth rollovers.
+
 ## December 30, 2026: exercise and longevity resolved
 
 - Recorded Gordo's ruling of December 30, 2026: for True Wealth, longevity means building a strength reserve for later life and getting ample daily movement, as covered in [[src-redefining-aging|Redefining Aging]].
 - Updated [[health-as-wealth|Health as Wealth]], [[the-1000-day-plan|The 1,000-Day Plan]], and [[peak-net-worth|Peak Net Worth, Saving, and Spending]], describing performance goals as a separate pursuit.
-- Moved item 6 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items. Four open items remain, numbered 7 through 10.
+- Moved item 6 on [[conflicts-and-clarifications|Conflicts and Clarifications]] to resolved items.
 
 ## December 30, 2026: marriage filter resolved
 

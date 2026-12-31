@@ -18,6 +18,7 @@ Gordo describes the teen years as a transition from a parent-child relationship 
 
 - Get comfortable letting things go wrong. There is nothing and no one to fix other than yourself ([[src-teen-tactics-part-two|Teen Tactics - Part Two]]).
 - Avoid being a teenager's brain. All situations are temporary ([[src-teen-tactics-part-two|Teen Tactics - Part Two]]).
+- Don't act on anger ([[src-fatherhood|Fatherhood]]). Gordo adds that it is much easier to not be something than to decide whether it is OK to be something just this once or in a particular situation ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
 - If a child is old enough to ask, they are old enough to hear the answer ([[src-teen-tactics-part-two|Teen Tactics - Part Two]]).
 
 ## Incentives and agency

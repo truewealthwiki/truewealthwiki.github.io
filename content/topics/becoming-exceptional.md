@@ -51,6 +51,10 @@ Becoming exceptional, in Gordo's writing, comes from taking something seriously 
 - Do the work, choose games that fit your strengths, and execute. If peers play a game that doesn't fit your values, get out ([[src-enhancement-vs-replacement|Enhancement vs Replacement]]).
 - Tread carefully when tinkering with natural limits. Limits are useful ([[src-enhancement-vs-replacement|Enhancement vs Replacement]]).
 
+## Optimization and priorities
+
+- On December 30, 2026, Gordo clarified that the illusion of optimization applies across everything. Set priorities, focus on those, and let everything else be good enough ([[conflicts-and-clarifications|Conflicts and Clarifications]]). For the [[the-top-ten-list|Top Ten List]], the focus is the three priorities chosen at a time, while each other item gets a next step scheduled in the calendar.
+
 ## Related
 
 - [[the-1000-day-plan|The 1,000-Day Plan]]

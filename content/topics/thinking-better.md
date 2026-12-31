@@ -34,6 +34,10 @@ Thinking better means making fewer errors, doing less damage, and being able to 
 - Fewer decisions, slower decisions, fewer errors ([[src-part-four-of-better-thinking|Part Four of Better Thinking]]).
 - The Supermajority Clause: an idea that affects his kids needs a supermajority of them in favor, in the investment committee in his head. "Don't make permanent decisions on the basis of temporary feelings. Change Slowly" ([[src-the-supermajority-clause|The Supermajority Clause]]).
 
+## Optimization and priorities
+
+- On December 30, 2026, Gordo clarified that the illusion of optimization applies across everything. Set priorities, focus on those, and let everything else be good enough ([[conflicts-and-clarifications|Conflicts and Clarifications]]). For the [[the-top-ten-list|Top Ten List]], the focus is the three priorities chosen at a time, while each other item gets a next step scheduled in the calendar.
+
 ## Playing the game
 
 - Red flags: anxiety, breakdown, relationship failure, anger, ill health, and drama. Setbacks contain useful information ([[src-part-five-of-thinking-better|Part Five of Thinking Better]]).

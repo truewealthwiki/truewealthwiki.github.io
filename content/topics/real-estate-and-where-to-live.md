@@ -15,6 +15,11 @@ Gordo's real estate advice centers on place and time rather than property. "Live
 - Moving can become a habit, and travel can be an avoidance strategy for family challenges. His decision: "Make it work, right here" ([[src-core-capital-part-three|Core Capital - Part Three]]).
 - His father, asked what he could have done in his 50s, said "Put down roots." Find your people, find a partner, build a life together, and serve the community ([[src-counting-the-days-that-matter|Counting The Days That Matter]]).
 
+## Core Cost of Living and Total Cost of Living
+
+- **Core Cost of Living and Total Cost of Living.** Core Cost of Living covers the core expenses of running a household, such as housing, food, healthcare, taxes, and utilities. Total Cost of Living is the broader measure, including discretionary and other spending beyond those core expenses. On December 30, 2026, Gordo explained that the lower Christchurch figure in [[src-whats-the-cost-in-time|What's The Cost In Time]] (December 20, 2022) was his Core Cost of Living, while the higher figure in [[src-cash-flow-and-cash-coverage|Cash Flow and Cash Coverage]] (October 15, 2024) was his Total Cost of Living. The two posts therefore measure different things ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
+- For Wealth In Time, the standard calculation remains net worth divided by annual spending. Divide by Core Cost of Living when considering reducing spending to increase WIT ([[conflicts-and-clarifications|Conflicts and Clarifications]]).
+
 ## Expanding and contracting households
 
 - "Living with toddlers will be the most stressful period of your marriage." The number one task is to get through it with health and marriage intact. For Gordo it took a decade ([[src-core-capital-part-three|Core Capital - Part Three]]).
